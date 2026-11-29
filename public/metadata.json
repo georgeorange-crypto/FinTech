@@ -1,7 +1,7 @@
 {
-  "latest_date": "2026-11-28",
-  "market_data_date": "2026-11-28",
-  "chart_date": "2026-11-28",
+  "latest_date": "2026-11-29",
+  "market_data_date": "2026-11-29",
+  "chart_date": "2026-11-29",
   "regime": "mixed",
   "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。 但存在信号冲突，需要降低单一叙事置信度。",
   "key_moves": [
@@ -10,7 +10,7 @@
     "VIX 下跌 -11.16%",
     "TLT 下跌 -1.18%",
     "DXY 上涨 0.33%",
-    "Gold 上涨 3.75%"
+    "Gold 上涨 2.94%"
   ],
   "watch_points": [
     "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
@@ -30,11 +30,11 @@
     },
     {
       "label": "BTC",
-      "value": "-0.98%"
+      "value": "-0.97%"
     },
     {
       "label": "Gold",
-      "value": "3.75%"
+      "value": "2.94%"
     },
     {
       "label": "Oil",
@@ -43,13 +43,13 @@
   ],
   "top_themes": [
     "earnings: Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-    "earnings: Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-    "regulation: Injective asks SEC to allow order books for tokenized stock trading"
+    "regulation: Injective asks SEC to allow order books for tokenized stock trading",
+    "crypto_market_structure: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin"
   ],
   "news_counts": {
-    "must_read": 7,
-    "policy_watch": 3,
-    "background": 19
+    "must_read": 5,
+    "policy_watch": 2,
+    "background": 14
   },
   "focus_news": [
     {
@@ -68,24 +68,6 @@
         "META",
         "MSFT",
         "NVDA"
-      ]
-    },
-    {
-      "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-      "event_type": "earnings",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "AMZN",
-        "BTC",
-        "COIN",
-        "ETH",
-        "GOOGL"
       ]
     },
     {
@@ -121,6 +103,18 @@
         "ETH",
         "crypto market"
       ]
+    },
+    {
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "event_type": "other",
+      "importance_tier": 3,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "assets": []
     }
   ],
   "policy_news": [
@@ -157,18 +151,6 @@
         "ETH",
         "crypto market"
       ]
-    },
-    {
-      "title": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm",
-      "event_type": "central_bank_speech",
-      "importance_tier": 2,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
     }
   ],
   "asset_movers": [
@@ -182,21 +164,21 @@
       "direction": "down"
     },
     {
-      "symbol": "SI=F",
-      "group": "COMMODITIES",
-      "price": "43.70",
-      "one_day": "9.11%",
-      "five_day": "-1.39%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
       "symbol": "3690.HK",
       "group": "HK_MARKET",
       "price": "67.85",
       "one_day": "8.21%",
       "five_day": "2.03%",
       "trend": "downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "SI=F",
+      "group": "COMMODITIES",
+      "price": "43.17",
+      "one_day": "7.78%",
+      "five_day": "-2.60%",
+      "trend": "strong_downtrend",
       "direction": "up"
     },
     {
@@ -218,15 +200,6 @@
       "direction": "up"
     },
     {
-      "symbol": "HG=F",
-      "group": "COMMODITIES",
-      "price": "5.60",
-      "one_day": "5.03%",
-      "five_day": "-0.44%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
       "symbol": "1810.HK",
       "group": "HK_MARKET",
       "price": "27.80",
@@ -236,32 +209,41 @@
       "direction": "up"
     },
     {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "90.84",
-      "one_day": "-3.98%",
-      "five_day": "-1.24%",
+      "symbol": "1211.HK",
+      "group": "HK_MARKET",
+      "price": "59.00",
+      "one_day": "3.69%",
+      "five_day": "-5.37%",
       "trend": "strong_downtrend",
-      "direction": "down"
+      "direction": "up"
+    },
+    {
+      "symbol": "HG=F",
+      "group": "COMMODITIES",
+      "price": "5.52",
+      "one_day": "3.46%",
+      "five_day": "-1.92%",
+      "trend": "strong_downtrend",
+      "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-11-28/COMMODITIES_summary.png"
+      "src": "charts/2026-11-29/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-11-28/CRYPTO_summary.png"
+      "src": "charts/2026-11-29/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-11-28/HK_MARKET_summary.png"
+      "src": "charts/2026-11-29/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-11-28/US_EQUITY_summary.png"
+      "src": "charts/2026-11-29/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-11-28.html"
+  "latest_report_href": "reports/2026-11-29.html"
 }
