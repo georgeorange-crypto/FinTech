@@ -1,16 +1,15 @@
 {
-  "latest_date": "2026-11-29",
-  "market_data_date": "2026-11-29",
-  "chart_date": "2026-11-29",
-  "regime": "mixed",
-  "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。 但存在信号冲突，需要降低单一叙事置信度。",
+  "latest_date": "2026-11-30",
+  "market_data_date": "2026-11-30",
+  "chart_date": "2026-11-30",
+  "regime": "risk_on",
+  "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
   "key_moves": [
     "SPY 上涨 1.62%",
     "QQQ 上涨 2.69%",
     "VIX 下跌 -11.16%",
     "TLT 下跌 -1.18%",
-    "DXY 上涨 0.33%",
-    "Gold 上涨 2.94%"
+    "Gold 上涨 1.54%"
   ],
   "watch_points": [
     "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
@@ -30,84 +29,68 @@
     },
     {
       "label": "BTC",
-      "value": "-0.97%"
+      "value": "1.84%"
     },
     {
       "label": "Gold",
-      "value": "2.94%"
+      "value": "1.54%"
     },
     {
       "label": "Oil",
-      "value": "-0.72%"
+      "value": "0.65%"
     }
   ],
   "top_themes": [
-    "earnings: Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-    "regulation: Injective asks SEC to allow order books for tokenized stock trading",
-    "crypto_market_structure: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin"
+    "fiscal_policy: Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+    "central_bank_speech: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+    "earnings: Salesforce earnings will give a status check on how software stocks are coping with AI turmoil"
   ],
   "news_counts": {
     "must_read": 5,
     "policy_watch": 2,
-    "background": 14
+    "background": 6
   },
   "focus_news": [
     {
-      "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+      "event_type": "central_bank_speech",
+      "importance_tier": 2,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
       "event_type": "earnings",
       "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
+      "impact_strength": "low",
+      "impact_direction": "unknown",
       "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
-      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
-      "assets": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ]
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    },
-    {
-      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-      "event_type": "crypto_market_structure",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    },
-    {
-      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "title": "Payment and Settlement Statistics (Oct.)",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
       "event_type": "other",
       "importance_tier": 3,
       "impact_strength": "low",
@@ -119,38 +102,28 @@
   ],
   "policy_news": [
     {
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
-      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-      "event_type": "crypto_market_structure",
+      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+      "event_type": "central_bank_speech",
       "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     }
   ],
   "asset_movers": [
@@ -164,86 +137,86 @@
       "direction": "down"
     },
     {
-      "symbol": "3690.HK",
+      "symbol": "1810.HK",
       "group": "HK_MARKET",
-      "price": "67.85",
-      "one_day": "8.21%",
-      "five_day": "2.03%",
+      "price": "26.28",
+      "one_day": "-5.47%",
+      "five_day": "-4.51%",
+      "trend": "range_bound",
+      "direction": "down"
+    },
+    {
+      "symbol": "BZ=F",
+      "group": "COMMODITIES",
+      "price": "91.27",
+      "one_day": "-4.37%",
+      "five_day": "-1.40%",
       "trend": "downtrend",
-      "direction": "up"
+      "direction": "down"
     },
     {
       "symbol": "SI=F",
       "group": "COMMODITIES",
-      "price": "43.17",
-      "one_day": "7.78%",
-      "five_day": "-2.60%",
+      "price": "44.40",
+      "one_day": "2.87%",
+      "five_day": "8.21%",
       "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "QQQ",
+      "group": "US_EQUITY",
+      "price": "650.99",
+      "one_day": "2.69%",
+      "five_day": "0.92%",
+      "trend": "downtrend",
       "direction": "up"
     },
     {
       "symbol": "9988.HK",
       "group": "HK_MARKET",
-      "price": "88.30",
-      "one_day": "7.03%",
-      "five_day": "5.94%",
+      "price": "86.40",
+      "one_day": "-2.15%",
+      "five_day": "4.03%",
       "trend": "strong_downtrend",
-      "direction": "up"
+      "direction": "down"
     },
     {
-      "symbol": "NG=F",
-      "group": "COMMODITIES",
-      "price": "3.49",
-      "one_day": "6.79%",
-      "five_day": "6.82%",
-      "trend": "strong_uptrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "1810.HK",
-      "group": "HK_MARKET",
-      "price": "27.80",
-      "one_day": "4.51%",
-      "five_day": "0.58%",
-      "trend": "range_bound",
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "71.90",
+      "one_day": "2.04%",
+      "five_day": "3.28%",
+      "trend": "downtrend",
       "direction": "up"
     },
     {
       "symbol": "1211.HK",
       "group": "HK_MARKET",
-      "price": "59.00",
-      "one_day": "3.69%",
-      "five_day": "-5.37%",
+      "price": "57.90",
+      "one_day": "-1.86%",
+      "five_day": "-5.39%",
       "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "HG=F",
-      "group": "COMMODITIES",
-      "price": "5.52",
-      "one_day": "3.46%",
-      "five_day": "-1.92%",
-      "trend": "strong_downtrend",
-      "direction": "up"
+      "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-11-29/COMMODITIES_summary.png"
+      "src": "charts/2026-11-30/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-11-29/CRYPTO_summary.png"
+      "src": "charts/2026-11-30/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-11-29/HK_MARKET_summary.png"
+      "src": "charts/2026-11-30/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-11-29/US_EQUITY_summary.png"
+      "src": "charts/2026-11-30/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-11-29.html"
+  "latest_report_href": "reports/2026-11-30.html"
 }
