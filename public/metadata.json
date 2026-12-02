@@ -1,101 +1,115 @@
 {
-  "latest_date": "2026-12-01",
-  "market_data_date": "2026-12-01",
-  "chart_date": "2026-12-01",
-  "regime": "risk_on",
-  "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
+  "latest_date": "2026-12-03",
+  "market_data_date": "2026-12-03",
+  "chart_date": "2026-12-03",
+  "regime": "unknown",
+  "regime_summary": "市场信号不足，暂不判断明确状态。",
   "key_moves": [
-    "SPY 上涨 0.63%",
-    "QQQ 上涨 1.10%",
-    "VIX 下跌 -3.55%",
-    "Oil 上涨 1.27%",
-    "ETH 上涨 3.14%"
+    "QQQ 下跌 -0.61%",
+    "Gold 上涨 1.12%"
   ],
   "watch_points": [
-    "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
+    "关注后续数据是否确认当前跨资产信号。"
   ],
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "0.63%"
+      "value": "-0.02%"
     },
     {
       "label": "QQQ",
-      "value": "1.10%"
+      "value": "-0.61%"
     },
     {
       "label": "VIX",
-      "value": "-3.55%"
+      "value": "-2.86%"
     },
     {
       "label": "BTC",
-      "value": "1.85%"
+      "value": "-0.31%"
     },
     {
       "label": "Gold",
-      "value": "0.32%"
+      "value": "1.12%"
     },
     {
       "label": "Oil",
-      "value": "1.27%"
+      "value": "0.20%"
     }
   ],
   "top_themes": [
-    "fiscal_policy: Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-    "earnings: Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
-    "central_bank_speech: Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)"
+    "earnings: Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+    "earnings: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+    "crypto_market_structure: Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%"
   ],
   "news_counts": {
-    "must_read": 5,
-    "policy_watch": 2,
+    "must_read": 8,
+    "policy_watch": 4,
     "background": 20
   },
   "focus_news": [
     {
-      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
       "event_type": "earnings",
       "importance_tier": 2,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
-      "event_type": "central_bank_speech",
-      "importance_tier": 2,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-      "event_type": "other",
-      "importance_tier": 3,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
+      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
+      "assets": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "event_type": "earnings",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
+      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
+      "assets": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "event_type": "crypto_market_structure",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
       "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
@@ -107,40 +121,58 @@
   ],
   "policy_news": [
     {
-      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "event_type": "crypto_market_structure",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
     },
     {
-      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
-      "event_type": "central_bank_speech",
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "event_type": "regulation",
       "importance_tier": 2,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
     }
   ],
   "asset_movers": [
-    {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "89.36",
-      "one_day": "-6.59%",
-      "five_day": "-0.01%",
-      "trend": "downtrend",
-      "direction": "down"
-    },
     {
       "symbol": "3690.HK",
       "group": "HK_MARKET",
@@ -160,68 +192,77 @@
       "direction": "down"
     },
     {
+      "symbol": "SI=F",
+      "group": "COMMODITIES",
+      "price": "44.40",
+      "one_day": "3.74%",
+      "five_day": "8.93%",
+      "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
       "symbol": "^VIX",
       "group": "US_MACRO_MARKET",
-      "price": "21.18",
-      "one_day": "-3.55%",
-      "five_day": "-19.65%",
+      "price": "18.71",
+      "one_day": "-2.86%",
+      "five_day": "-33.86%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
-      "symbol": "ETH",
-      "group": "CRYPTO",
-      "price": "1,706.79",
-      "one_day": "3.14%",
-      "five_day": "0.96%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "SI=F",
+      "symbol": "BZ=F",
       "group": "COMMODITIES",
-      "price": "44.26",
-      "one_day": "3.13%",
-      "five_day": "2.58%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "SOLANA",
-      "group": "CRYPTO",
-      "price": "73.37",
-      "one_day": "2.87%",
-      "five_day": "4.25%",
-      "trend": "range_bound",
-      "direction": "up"
+      "price": "92.35",
+      "one_day": "-2.57%",
+      "five_day": "1.04%",
+      "trend": "downtrend",
+      "direction": "down"
     },
     {
       "symbol": "HG=F",
       "group": "COMMODITIES",
-      "price": "5.61",
-      "one_day": "2.65%",
-      "five_day": "-0.36%",
+      "price": "5.64",
+      "one_day": "2.56%",
+      "five_day": "5.27%",
       "trend": "strong_downtrend",
       "direction": "up"
+    },
+    {
+      "symbol": "0700.HK",
+      "group": "HK_MARKET",
+      "price": "350.00",
+      "one_day": "-2.56%",
+      "five_day": "2.46%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "9988.HK",
+      "group": "HK_MARKET",
+      "price": "87.35",
+      "one_day": "-1.85%",
+      "five_day": "6.27%",
+      "trend": "strong_downtrend",
+      "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-01/COMMODITIES_summary.png"
+      "src": "charts/2026-12-03/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-01/CRYPTO_summary.png"
+      "src": "charts/2026-12-03/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-01/HK_MARKET_summary.png"
+      "src": "charts/2026-12-03/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-01/US_EQUITY_summary.png"
+      "src": "charts/2026-12-03/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-01.html"
+  "latest_report_href": "reports/2026-12-03.html"
 }
