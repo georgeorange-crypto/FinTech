@@ -1,12 +1,15 @@
 {
-  "latest_date": "2026-12-03",
-  "market_data_date": "2026-12-03",
-  "chart_date": "2026-12-03",
+  "latest_date": "2026-12-04",
+  "market_data_date": "2026-12-04",
+  "chart_date": "2026-12-04",
   "regime": "unknown",
   "regime_summary": "市场信号不足，暂不判断明确状态。",
   "key_moves": [
-    "QQQ 下跌 -0.61%",
-    "Gold 上涨 1.12%"
+    "QQQ 上涨 0.89%",
+    "Gold 上涨 2.33%",
+    "Oil 下跌 -3.17%",
+    "BTC 下跌 -12.01%",
+    "ETH 下跌 -2.80%"
   ],
   "watch_points": [
     "关注后续数据是否确认当前跨资产信号。"
@@ -14,74 +17,54 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "-0.02%"
+      "value": "0.06%"
     },
     {
       "label": "QQQ",
-      "value": "-0.61%"
+      "value": "0.89%"
     },
     {
       "label": "VIX",
-      "value": "-2.86%"
+      "value": "0.11%"
     },
     {
       "label": "BTC",
-      "value": "-0.31%"
+      "value": "-12.01%"
     },
     {
       "label": "Gold",
-      "value": "1.12%"
+      "value": "2.33%"
     },
     {
       "label": "Oil",
-      "value": "0.20%"
+      "value": "-3.17%"
     }
   ],
   "top_themes": [
-    "earnings: Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-    "earnings: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+    "regulation: SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
     "crypto_market_structure: Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%"
   ],
   "news_counts": {
-    "must_read": 8,
-    "policy_watch": 4,
+    "must_read": 4,
+    "policy_watch": 2,
     "background": 20
   },
   "focus_news": [
     {
-      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-      "event_type": "earnings",
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
-      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-      "event_type": "earnings",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
-      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
-      "assets": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
       ]
     },
     {
@@ -102,25 +85,49 @@
       ]
     },
     {
-      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "event_type": "other",
+      "importance_tier": 3,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "assets": []
+    },
+    {
+      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+      "event_type": "other",
+      "importance_tier": 3,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "assets": []
     }
   ],
   "policy_news": [
     {
+      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
       "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
@@ -129,40 +136,6 @@
       "impact_strength": "high",
       "impact_direction": "mixed",
       "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    },
-    {
-      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    },
-    {
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
       "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
@@ -174,95 +147,95 @@
   ],
   "asset_movers": [
     {
-      "symbol": "3690.HK",
-      "group": "HK_MARKET",
-      "price": "66.15",
-      "one_day": "-4.20%",
-      "five_day": "3.04%",
+      "symbol": "BTC",
+      "group": "CRYPTO",
+      "price": "52,471.20",
+      "one_day": "-12.01%",
+      "five_day": "-12.36%",
       "trend": "strong_downtrend",
       "direction": "down"
     },
     {
-      "symbol": "1810.HK",
-      "group": "HK_MARKET",
-      "price": "25.66",
-      "one_day": "-3.97%",
-      "five_day": "-3.17%",
-      "trend": "range_bound",
+      "symbol": "RIPPLE",
+      "group": "CRYPTO",
+      "price": "0.86",
+      "one_day": "-9.43%",
+      "five_day": "-9.56%",
+      "trend": "strong_downtrend",
       "direction": "down"
     },
     {
-      "symbol": "SI=F",
-      "group": "COMMODITIES",
-      "price": "44.40",
-      "one_day": "3.74%",
-      "five_day": "8.93%",
+      "symbol": "BINANCECOIN",
+      "group": "CRYPTO",
+      "price": "515.01",
+      "one_day": "-8.91%",
+      "five_day": "-7.07%",
       "trend": "strong_downtrend",
-      "direction": "up"
+      "direction": "down"
     },
     {
-      "symbol": "^VIX",
-      "group": "US_MACRO_MARKET",
-      "price": "18.71",
-      "one_day": "-2.86%",
-      "five_day": "-33.86%",
-      "trend": "range_bound",
+      "symbol": "1211.HK",
+      "group": "HK_MARKET",
+      "price": "55.75",
+      "one_day": "-6.93%",
+      "five_day": "-3.80%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "68.40",
+      "one_day": "-5.54%",
+      "five_day": "-4.45%",
+      "trend": "strong_downtrend",
       "direction": "down"
     },
     {
       "symbol": "BZ=F",
       "group": "COMMODITIES",
-      "price": "92.35",
-      "one_day": "-2.57%",
-      "five_day": "1.04%",
-      "trend": "downtrend",
+      "price": "90.10",
+      "one_day": "-5.49%",
+      "five_day": "-4.77%",
+      "trend": "strong_downtrend",
       "direction": "down"
     },
     {
-      "symbol": "HG=F",
+      "symbol": "SI=F",
       "group": "COMMODITIES",
-      "price": "5.64",
-      "one_day": "2.56%",
-      "five_day": "5.27%",
+      "price": "46.22",
+      "one_day": "4.48%",
+      "five_day": "15.40%",
       "trend": "strong_downtrend",
       "direction": "up"
     },
     {
-      "symbol": "0700.HK",
-      "group": "HK_MARKET",
-      "price": "350.00",
-      "one_day": "-2.56%",
-      "five_day": "2.46%",
-      "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "9988.HK",
-      "group": "HK_MARKET",
-      "price": "87.35",
-      "one_day": "-1.85%",
-      "five_day": "6.27%",
-      "trend": "strong_downtrend",
-      "direction": "down"
+      "symbol": "NG=F",
+      "group": "COMMODITIES",
+      "price": "3.69",
+      "one_day": "3.91%",
+      "five_day": "12.91%",
+      "trend": "strong_uptrend",
+      "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-03/COMMODITIES_summary.png"
+      "src": "charts/2026-12-04/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-03/CRYPTO_summary.png"
+      "src": "charts/2026-12-04/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-03/HK_MARKET_summary.png"
+      "src": "charts/2026-12-04/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-03/US_EQUITY_summary.png"
+      "src": "charts/2026-12-04/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-03.html"
+  "latest_report_href": "reports/2026-12-04.html"
 }
