@@ -6,10 +6,11 @@
   "regime_summary": "市场信号不足，暂不判断明确状态。",
   "key_moves": [
     "QQQ 上涨 0.89%",
-    "Gold 上涨 2.33%",
-    "Oil 下跌 -3.17%",
-    "BTC 下跌 -12.01%",
-    "ETH 下跌 -2.80%"
+    "VIX 上涨 10.78%",
+    "Gold 下跌 -2.79%",
+    "Oil 下跌 -2.03%",
+    "BTC 下跌 -13.10%",
+    "ETH 下跌 -4.83%"
   ],
   "watch_points": [
     "关注后续数据是否确认当前跨资产信号。"
@@ -17,7 +18,7 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "0.06%"
+      "value": "0.04%"
     },
     {
       "label": "QQQ",
@@ -25,31 +26,49 @@
     },
     {
       "label": "VIX",
-      "value": "0.11%"
+      "value": "10.78%"
     },
     {
       "label": "BTC",
-      "value": "-12.01%"
+      "value": "-13.10%"
     },
     {
       "label": "Gold",
-      "value": "2.33%"
+      "value": "-2.79%"
     },
     {
       "label": "Oil",
-      "value": "-3.17%"
+      "value": "-2.03%"
     }
   ],
   "top_themes": [
-    "regulation: SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-    "crypto_market_structure: Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%"
+    "research_publication: (Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+    "regulation: SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers"
   ],
   "news_counts": {
     "must_read": 4,
-    "policy_watch": 2,
+    "policy_watch": 1,
     "background": 20
   },
   "focus_news": [
+    {
+      "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "event_type": "research_publication",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "研究论文通常是背景材料，本身不一定代表即时政策变化。 但标题或摘要同时涉及重大市场主题，因此提升为重要跟踪项。",
+      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "assets": [
+        "BTC",
+        "DXY",
+        "GC=F",
+        "QQQ",
+        "SPY"
+      ]
+    },
     {
       "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
       "source": "SEC Press Releases",
@@ -68,26 +87,9 @@
       ]
     },
     {
-      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-      "event_type": "crypto_market_structure",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    },
-    {
-      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "source": "ECB Press Releases",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "event_type": "other",
       "importance_tier": 3,
       "impact_strength": "low",
@@ -97,9 +99,9 @@
       "assets": []
     },
     {
-      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
       "event_type": "other",
       "importance_tier": 3,
       "impact_strength": "low",
@@ -126,97 +128,80 @@
         "ETH",
         "crypto market"
       ]
-    },
-    {
-      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-      "event_type": "crypto_market_structure",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
     }
   ],
   "asset_movers": [
     {
       "symbol": "BTC",
       "group": "CRYPTO",
-      "price": "52,471.20",
-      "one_day": "-12.01%",
-      "five_day": "-12.36%",
+      "price": "51,176.86",
+      "one_day": "-13.10%",
+      "five_day": "-13.74%",
       "trend": "strong_downtrend",
       "direction": "down"
     },
     {
       "symbol": "RIPPLE",
       "group": "CRYPTO",
-      "price": "0.86",
-      "one_day": "-9.43%",
-      "five_day": "-9.56%",
+      "price": "0.81",
+      "one_day": "-12.20%",
+      "five_day": "-13.41%",
       "trend": "strong_downtrend",
       "direction": "down"
+    },
+    {
+      "symbol": "^VIX",
+      "group": "US_MACRO_MARKET",
+      "price": "20.45",
+      "one_day": "10.78%",
+      "five_day": "-14.11%",
+      "trend": "range_bound",
+      "direction": "up"
     },
     {
       "symbol": "BINANCECOIN",
       "group": "CRYPTO",
-      "price": "515.01",
-      "one_day": "-8.91%",
-      "five_day": "-7.07%",
-      "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "1211.HK",
-      "group": "HK_MARKET",
-      "price": "55.75",
-      "one_day": "-6.93%",
-      "five_day": "-3.80%",
-      "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "SOLANA",
-      "group": "CRYPTO",
-      "price": "68.40",
-      "one_day": "-5.54%",
-      "five_day": "-4.45%",
-      "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "90.10",
-      "one_day": "-5.49%",
-      "five_day": "-4.77%",
+      "price": "498.69",
+      "one_day": "-10.70%",
+      "five_day": "-9.62%",
       "trend": "strong_downtrend",
       "direction": "down"
     },
     {
       "symbol": "SI=F",
       "group": "COMMODITIES",
-      "price": "46.22",
-      "one_day": "4.48%",
-      "five_day": "15.40%",
+      "price": "43.47",
+      "one_day": "-5.34%",
+      "five_day": "0.71%",
       "trend": "strong_downtrend",
-      "direction": "up"
+      "direction": "down"
     },
     {
-      "symbol": "NG=F",
-      "group": "COMMODITIES",
-      "price": "3.69",
-      "one_day": "3.91%",
-      "five_day": "12.91%",
-      "trend": "strong_uptrend",
-      "direction": "up"
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "67.03",
+      "one_day": "-4.87%",
+      "five_day": "-4.87%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "ETH",
+      "group": "CRYPTO",
+      "price": "1,565.89",
+      "one_day": "-4.83%",
+      "five_day": "-4.87%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "9988.HK",
+      "group": "HK_MARKET",
+      "price": "83.75",
+      "one_day": "-2.84%",
+      "five_day": "-5.15%",
+      "trend": "strong_downtrend",
+      "direction": "down"
     }
   ],
   "chart_tiles": [
