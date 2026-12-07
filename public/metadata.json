@@ -1,17 +1,17 @@
 {
-  "latest_date": "2026-12-06",
-  "market_data_date": "2026-12-06",
-  "chart_date": "2026-12-06",
-  "regime": "risk_off",
-  "regime_summary": "股指回落、VIX 抬升且避险资产走强，市场偏风险规避。",
+  "latest_date": "2026-12-07",
+  "market_data_date": "2026-12-07",
+  "chart_date": "2026-12-07",
+  "regime": "mixed",
+  "regime_summary": "股指回落、VIX 抬升且避险资产走强，市场偏风险规避。 但存在信号冲突，需要降低单一叙事置信度。",
   "key_moves": [
     "SPY 下跌 -1.50%",
     "QQQ 下跌 -2.64%",
     "VIX 上涨 17.39%",
     "TLT 上涨 0.80%",
-    "Oil 下跌 -1.43%",
-    "BTC 下跌 -3.69%",
-    "ETH 下跌 -3.08%"
+    "Oil 上涨 1.26%",
+    "BTC 上涨 9.74%",
+    "ETH 上涨 10.54%"
   ],
   "watch_points": [
     "关注避险是否演变为信用或流动性压力。"
@@ -31,102 +31,69 @@
     },
     {
       "label": "BTC",
-      "value": "-3.69%"
+      "value": "9.74%"
     },
     {
       "label": "Gold",
-      "value": "0.33%"
+      "value": "0.31%"
     },
     {
       "label": "Oil",
-      "value": "-1.43%"
+      "value": "1.26%"
     }
   ],
   "top_themes": [
-    "fiscal_policy: My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "fiscal_policy: Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-    "macro_data: U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%"
+    "crypto_market_structure: Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper"
   ],
   "news_counts": {
-    "must_read": 10,
-    "policy_watch": 6,
-    "background": 16
+    "must_read": 3,
+    "policy_watch": 1,
+    "background": 6
   },
   "focus_news": [
     {
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "source": "ECB Press Releases",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-      "event_type": "macro_data",
-      "importance_tier": 1,
+      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "event_type": "crypto_market_structure",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "event_type": "other",
+      "importance_tier": 3,
       "impact_strength": "low",
       "impact_direction": "unknown",
-      "reason": "这类宏观数据会直接改变市场对通胀、增长和政策路径的预期。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "market_impact": "更偏背景信息，短期市场影响可能有限。",
       "assets": []
     },
     {
-      "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-      "event_type": "macro_data",
-      "importance_tier": 1,
+      "title": "Bank of Japan's Transactions with the Government (Nov.)",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "event_type": "other",
+      "importance_tier": 3,
       "impact_strength": "low",
       "impact_direction": "unknown",
-      "reason": "这类宏观数据会直接改变市场对通胀、增长和政策路径的预期。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "market_impact": "更偏背景信息，短期市场影响可能有限。",
       "assets": []
     }
   ],
   "policy_news": [
-    {
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "source": "ECB Press Releases",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
     {
       "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
       "source": "CoinDesk",
@@ -156,38 +123,47 @@
       "direction": "up"
     },
     {
-      "symbol": "BTC",
-      "group": "CRYPTO",
-      "price": "43,692.08",
-      "one_day": "-3.69%",
-      "five_day": "-26.63%",
-      "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
       "symbol": "ETH",
       "group": "CRYPTO",
-      "price": "1,368.67",
-      "one_day": "-3.08%",
-      "five_day": "-17.73%",
+      "price": "1,468.56",
+      "one_day": "10.54%",
+      "five_day": "-11.63%",
       "trend": "strong_downtrend",
-      "direction": "down"
+      "direction": "up"
     },
     {
-      "symbol": "9988.HK",
-      "group": "HK_MARKET",
-      "price": "83.75",
-      "one_day": "-2.84%",
-      "five_day": "-5.15%",
+      "symbol": "BTC",
+      "group": "CRYPTO",
+      "price": "47,236.16",
+      "one_day": "9.74%",
+      "five_day": "-20.79%",
       "trend": "strong_downtrend",
-      "direction": "down"
+      "direction": "up"
+    },
+    {
+      "symbol": "BINANCECOIN",
+      "group": "CRYPTO",
+      "price": "463.30",
+      "one_day": "9.07%",
+      "five_day": "-18.05%",
+      "trend": "strong_downtrend",
+      "direction": "up"
     },
     {
       "symbol": "SOLANA",
       "group": "CRYPTO",
-      "price": "59.12",
-      "one_day": "2.75%",
-      "five_day": "-18.43%",
+      "price": "61.69",
+      "one_day": "9.05%",
+      "five_day": "-14.80%",
+      "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "RIPPLE",
+      "group": "CRYPTO",
+      "price": "0.78",
+      "one_day": "5.93%",
+      "five_day": "-17.49%",
       "trend": "strong_downtrend",
       "direction": "up"
     },
@@ -201,41 +177,32 @@
       "direction": "down"
     },
     {
-      "symbol": "0700.HK",
+      "symbol": "1211.HK",
       "group": "HK_MARKET",
-      "price": "334.40",
-      "one_day": "-2.17%",
-      "five_day": "-5.00%",
+      "price": "55.90",
+      "one_day": "2.10%",
+      "five_day": "-6.21%",
       "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "NG=F",
-      "group": "COMMODITIES",
-      "price": "3.58",
-      "one_day": "-2.05%",
-      "five_day": "2.66%",
-      "trend": "strong_uptrend",
-      "direction": "down"
+      "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-06/COMMODITIES_summary.png"
+      "src": "charts/2026-12-07/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-06/CRYPTO_summary.png"
+      "src": "charts/2026-12-07/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-06/HK_MARKET_summary.png"
+      "src": "charts/2026-12-07/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-06/US_EQUITY_summary.png"
+      "src": "charts/2026-12-07/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-06.html"
+  "latest_report_href": "reports/2026-12-07.html"
 }
