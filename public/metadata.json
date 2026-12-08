@@ -1,17 +1,15 @@
 {
-  "latest_date": "2026-12-07",
-  "market_data_date": "2026-12-07",
-  "chart_date": "2026-12-07",
+  "latest_date": "2026-12-08",
+  "market_data_date": "2026-12-08",
+  "chart_date": "2026-12-08",
   "regime": "mixed",
   "regime_summary": "股指回落、VIX 抬升且避险资产走强，市场偏风险规避。 但存在信号冲突，需要降低单一叙事置信度。",
   "key_moves": [
-    "SPY 下跌 -1.50%",
-    "QQQ 下跌 -2.64%",
-    "VIX 上涨 17.39%",
-    "TLT 上涨 0.80%",
-    "Oil 上涨 1.26%",
-    "BTC 上涨 9.74%",
-    "ETH 上涨 10.54%"
+    "SPY 下跌 -0.95%",
+    "QQQ 下跌 -1.57%",
+    "VIX 上涨 7.34%",
+    "Gold 上涨 0.69%",
+    "BTC 上涨 2.03%"
   ],
   "watch_points": [
     "关注避险是否演变为信用或流动性压力。"
@@ -19,47 +17,85 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "-1.50%"
+      "value": "-0.95%"
     },
     {
       "label": "QQQ",
-      "value": "-2.64%"
+      "value": "-1.57%"
     },
     {
       "label": "VIX",
-      "value": "17.39%"
+      "value": "7.34%"
     },
     {
       "label": "BTC",
-      "value": "9.74%"
+      "value": "2.03%"
     },
     {
       "label": "Gold",
-      "value": "0.31%"
+      "value": "0.69%"
     },
     {
       "label": "Oil",
-      "value": "1.26%"
+      "value": "-0.53%"
     }
   ],
   "top_themes": [
-    "crypto_market_structure: Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper"
+    "central_bank_decision: Fed's December rate hike is priced in. Projections for 2027 are the real test",
+    "earnings: Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+    "regulation: SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
   ],
   "news_counts": {
-    "must_read": 3,
-    "policy_watch": 1,
-    "background": 6
+    "must_read": 8,
+    "policy_watch": 4,
+    "background": 20
   },
   "focus_news": [
     {
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-      "event_type": "crypto_market_structure",
+      "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "event_type": "central_bank_decision",
+      "importance_tier": 1,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "央行决策会重定价利率、汇率、久期资产和风险资产。",
+      "market_impact": "主要影响 QQQ，方向为 negative，强度 high；鹰派政策提高折现率，压制成长股估值。",
+      "assets": [
+        "BTC",
+        "DXY",
+        "QQQ",
+        "SPY",
+        "TLT"
+      ]
+    },
+    {
+      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "event_type": "earnings",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
+      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
+      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
+      "assets": [
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
+      ]
+    },
+    {
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
       "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
@@ -69,40 +105,68 @@
       ]
     },
     {
-      "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
-      "event_type": "other",
-      "importance_tier": 3,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
-      "market_impact": "更偏背景信息，短期市场影响可能有限。",
-      "assets": []
-    },
-    {
-      "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
-      "event_type": "other",
-      "importance_tier": 3,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
-      "market_impact": "更偏背景信息，短期市场影响可能有限。",
-      "assets": []
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
     }
   ],
   "policy_news": [
     {
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-      "event_type": "crypto_market_structure",
+      "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+      "event_type": "central_bank_decision",
+      "importance_tier": 1,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "央行决策会重定价利率、汇率、久期资产和风险资产。",
+      "market_impact": "主要影响 QQQ，方向为 negative，强度 high；鹰派政策提高折现率，压制成长股估值。",
+      "assets": [
+        "BTC",
+        "DXY",
+        "QQQ",
+        "SPY",
+        "TLT"
+      ]
+    },
+    {
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+      "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
       "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
@@ -116,72 +180,72 @@
     {
       "symbol": "^VIX",
       "group": "US_MACRO_MARKET",
-      "price": "21.67",
-      "one_day": "17.39%",
-      "five_day": "-8.99%",
+      "price": "23.26",
+      "one_day": "7.34%",
+      "five_day": "5.92%",
       "trend": "range_bound",
       "direction": "up"
     },
     {
-      "symbol": "ETH",
-      "group": "CRYPTO",
-      "price": "1,468.56",
-      "one_day": "10.54%",
-      "five_day": "-11.63%",
+      "symbol": "0700.HK",
+      "group": "HK_MARKET",
+      "price": "351.00",
+      "one_day": "3.48%",
+      "five_day": "0.29%",
       "trend": "strong_downtrend",
       "direction": "up"
     },
     {
-      "symbol": "BTC",
-      "group": "CRYPTO",
-      "price": "47,236.16",
-      "one_day": "9.74%",
-      "five_day": "-20.79%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "BINANCECOIN",
-      "group": "CRYPTO",
-      "price": "463.30",
-      "one_day": "9.07%",
-      "five_day": "-18.05%",
-      "trend": "strong_downtrend",
+      "symbol": "1810.HK",
+      "group": "HK_MARKET",
+      "price": "25.04",
+      "one_day": "3.47%",
+      "five_day": "-2.42%",
+      "trend": "range_bound",
       "direction": "up"
     },
     {
       "symbol": "SOLANA",
       "group": "CRYPTO",
-      "price": "61.69",
-      "one_day": "9.05%",
-      "five_day": "-14.80%",
+      "price": "59.18",
+      "one_day": "-3.22%",
+      "five_day": "-16.00%",
       "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "SI=F",
+      "group": "COMMODITIES",
+      "price": "46.01",
+      "one_day": "3.08%",
+      "five_day": "7.51%",
+      "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "HG=F",
+      "group": "COMMODITIES",
+      "price": "5.63",
+      "one_day": "2.91%",
+      "five_day": "2.25%",
+      "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "3690.HK",
+      "group": "HK_MARKET",
+      "price": "67.90",
+      "one_day": "2.80%",
+      "five_day": "2.65%",
+      "trend": "range_bound",
       "direction": "up"
     },
     {
       "symbol": "RIPPLE",
       "group": "CRYPTO",
-      "price": "0.78",
-      "one_day": "5.93%",
-      "five_day": "-17.49%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "QQQ",
-      "group": "US_EQUITY",
-      "price": "654.41",
-      "one_day": "-2.64%",
-      "five_day": "0.53%",
-      "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "1211.HK",
-      "group": "HK_MARKET",
-      "price": "55.90",
-      "one_day": "2.10%",
-      "five_day": "-6.21%",
+      "price": "0.79",
+      "one_day": "2.62%",
+      "five_day": "-14.73%",
       "trend": "strong_downtrend",
       "direction": "up"
     }
@@ -189,20 +253,20 @@
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-07/COMMODITIES_summary.png"
+      "src": "charts/2026-12-08/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-07/CRYPTO_summary.png"
+      "src": "charts/2026-12-08/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-07/HK_MARKET_summary.png"
+      "src": "charts/2026-12-08/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-07/US_EQUITY_summary.png"
+      "src": "charts/2026-12-08/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-07.html"
+  "latest_report_href": "reports/2026-12-08.html"
 }
