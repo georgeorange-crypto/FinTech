@@ -1,54 +1,52 @@
 {
-  "latest_date": "2026-12-08",
-  "market_data_date": "2026-12-08",
-  "chart_date": "2026-12-08",
-  "regime": "mixed",
-  "regime_summary": "股指回落、VIX 抬升且避险资产走强，市场偏风险规避。 但存在信号冲突，需要降低单一叙事置信度。",
+  "latest_date": "2026-12-09",
+  "market_data_date": "2026-12-09",
+  "chart_date": "2026-12-09",
+  "regime": "risk_on",
+  "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
   "key_moves": [
-    "SPY 下跌 -0.95%",
-    "QQQ 下跌 -1.57%",
-    "VIX 上涨 7.34%",
-    "Gold 上涨 0.69%",
-    "BTC 上涨 2.03%"
+    "SPY 上涨 0.45%",
+    "QQQ 上涨 0.86%",
+    "VIX 下跌 -6.15%"
   ],
   "watch_points": [
-    "关注避险是否演变为信用或流动性压力。"
+    "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
   ],
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "-0.95%"
+      "value": "0.45%"
     },
     {
       "label": "QQQ",
-      "value": "-1.57%"
+      "value": "0.86%"
     },
     {
       "label": "VIX",
-      "value": "7.34%"
+      "value": "-6.15%"
     },
     {
       "label": "BTC",
-      "value": "2.03%"
+      "value": "0.35%"
     },
     {
       "label": "Gold",
-      "value": "0.69%"
+      "value": "-0.43%"
     },
     {
       "label": "Oil",
-      "value": "-0.53%"
+      "value": "-0.35%"
     }
   ],
   "top_themes": [
     "central_bank_decision: Fed's December rate hike is priced in. Projections for 2027 are the real test",
-    "earnings: Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-    "regulation: SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme"
+    "fiscal_policy: My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+    "fiscal_policy: EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions"
   ],
   "news_counts": {
-    "must_read": 8,
-    "policy_watch": 4,
-    "background": 20
+    "must_read": 10,
+    "policy_watch": 8,
+    "background": 18
   },
   "focus_news": [
     {
@@ -70,9 +68,33 @@
       ]
     },
     {
-      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
       "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
       "event_type": "earnings",
       "importance_tier": 2,
       "impact_strength": "high",
@@ -85,40 +107,6 @@
         "META",
         "MSFT",
         "NVDA"
-      ]
-    },
-    {
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    },
-    {
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
       ]
     }
   ],
@@ -142,131 +130,121 @@
       ]
     },
     {
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     }
   ],
   "asset_movers": [
     {
       "symbol": "^VIX",
       "group": "US_MACRO_MARKET",
-      "price": "23.26",
-      "one_day": "7.34%",
-      "five_day": "5.92%",
+      "price": "21.83",
+      "one_day": "-6.15%",
+      "five_day": "13.34%",
       "trend": "range_bound",
-      "direction": "up"
+      "direction": "down"
     },
     {
-      "symbol": "0700.HK",
+      "symbol": "1211.HK",
       "group": "HK_MARKET",
-      "price": "351.00",
-      "one_day": "3.48%",
-      "five_day": "0.29%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "1810.HK",
-      "group": "HK_MARKET",
-      "price": "25.04",
-      "one_day": "3.47%",
-      "five_day": "-2.42%",
-      "trend": "range_bound",
-      "direction": "up"
-    },
-    {
-      "symbol": "SOLANA",
-      "group": "CRYPTO",
-      "price": "59.18",
-      "one_day": "-3.22%",
-      "five_day": "-16.00%",
+      "price": "53.30",
+      "one_day": "-3.09%",
+      "five_day": "-4.39%",
       "trend": "strong_downtrend",
       "direction": "down"
     },
     {
-      "symbol": "SI=F",
+      "symbol": "BZ=F",
       "group": "COMMODITIES",
-      "price": "46.01",
-      "one_day": "3.08%",
-      "five_day": "7.51%",
-      "trend": "range_bound",
-      "direction": "up"
+      "price": "88.10",
+      "one_day": "-2.92%",
+      "five_day": "-7.58%",
+      "trend": "strong_downtrend",
+      "direction": "down"
     },
     {
       "symbol": "HG=F",
       "group": "COMMODITIES",
-      "price": "5.63",
-      "one_day": "2.91%",
-      "five_day": "2.25%",
-      "trend": "strong_downtrend",
+      "price": "5.60",
+      "one_day": "1.82%",
+      "five_day": "0.24%",
+      "trend": "downtrend",
       "direction": "up"
     },
     {
-      "symbol": "3690.HK",
-      "group": "HK_MARKET",
-      "price": "67.90",
-      "one_day": "2.80%",
-      "five_day": "2.65%",
-      "trend": "range_bound",
-      "direction": "up"
-    },
-    {
-      "symbol": "RIPPLE",
+      "symbol": "ETH",
       "group": "CRYPTO",
-      "price": "0.79",
-      "one_day": "2.62%",
-      "five_day": "-14.73%",
+      "price": "1,420.36",
+      "one_day": "-1.60%",
+      "five_day": "-12.02%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "59.71",
+      "one_day": "0.93%",
+      "five_day": "-13.20%",
       "trend": "strong_downtrend",
       "direction": "up"
+    },
+    {
+      "symbol": "QQQ",
+      "group": "US_EQUITY",
+      "price": "649.73",
+      "one_day": "0.86%",
+      "five_day": "-3.03%",
+      "trend": "downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "BINANCECOIN",
+      "group": "CRYPTO",
+      "price": "446.45",
+      "one_day": "-0.80%",
+      "five_day": "-14.05%",
+      "trend": "strong_downtrend",
+      "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-08/COMMODITIES_summary.png"
+      "src": "charts/2026-12-09/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-08/CRYPTO_summary.png"
+      "src": "charts/2026-12-09/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-08/HK_MARKET_summary.png"
+      "src": "charts/2026-12-09/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-08/US_EQUITY_summary.png"
+      "src": "charts/2026-12-09/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-08.html"
+  "latest_report_href": "reports/2026-12-09.html"
 }
