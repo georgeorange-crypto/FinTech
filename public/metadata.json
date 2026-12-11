@@ -1,14 +1,17 @@
 {
-  "latest_date": "2026-12-10",
-  "market_data_date": "2026-12-10",
-  "chart_date": "2026-12-10",
+  "latest_date": "2026-12-11",
+  "market_data_date": "2026-12-11",
+  "chart_date": "2026-12-11",
   "regime": "unknown",
   "regime_summary": "市场信号不足，暂不判断明确状态。",
   "key_moves": [
-    "QQQ 上涨 0.61%",
-    "VIX 上涨 3.57%",
-    "TLT 上涨 0.86%",
-    "ETH 上涨 2.42%"
+    "SPY 下跌 -2.93%",
+    "QQQ 下跌 -3.23%",
+    "TLT 上涨 0.59%",
+    "DXY 下跌 -0.50%",
+    "Oil 下跌 -5.63%",
+    "BTC 下跌 -6.85%",
+    "ETH 下跌 -3.07%"
   ],
   "watch_points": [
     "关注后续数据是否确认当前跨资产信号。"
@@ -16,44 +19,44 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "0.05%"
+      "value": "-2.93%"
     },
     {
       "label": "QQQ",
-      "value": "0.61%"
+      "value": "-3.23%"
     },
     {
       "label": "VIX",
-      "value": "3.57%"
+      "value": "-1.68%"
     },
     {
       "label": "BTC",
-      "value": "1.16%"
+      "value": "-6.85%"
     },
     {
       "label": "Gold",
-      "value": "-0.48%"
+      "value": "0.29%"
     },
     {
       "label": "Oil",
-      "value": "0.39%"
+      "value": "-5.63%"
     }
   ],
   "top_themes": [
-    "macro_data: Live updates: Bitcoin slips under $48,000 as traders brace for CPI after Fed hike",
-    "macro_data: Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
-    "geopolitical_risk: Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist"
+    "macro_data: U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
+    "fiscal_policy: KuCoin calls EU sanctions plan confusing, says it was never heard",
+    "fiscal_policy: Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out"
   ],
   "news_counts": {
-    "must_read": 10,
+    "must_read": 9,
     "policy_watch": 6,
     "background": 20
   },
   "focus_news": [
     {
-      "title": "Live updates: Bitcoin slips under $48,000 as traders brace for CPI after Fed hike",
+      "title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
+      "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
       "event_type": "macro_data",
       "importance_tier": 1,
       "impact_strength": "high",
@@ -69,40 +72,28 @@
       ]
     },
     {
-      "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
+      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
-      "event_type": "macro_data",
+      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+      "event_type": "fiscal_policy",
       "importance_tier": 1,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "这类宏观数据会直接改变市场对通胀、增长和政策路径的预期。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
-      "assets": [
-        "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
-      ]
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
-      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
-      "event_type": "geopolitical_risk",
+      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "event_type": "fiscal_policy",
       "importance_tier": 1,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "地缘风险可能推升避险需求、能源价格和市场波动率。",
-      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
-      "assets": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ]
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -119,33 +110,33 @@
   ],
   "policy_news": [
     {
+      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
       "title": "Federal Reserve issues FOMC statement",
       "source": "Federal Reserve Press Releases",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "event_type": "central_bank_decision",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "央行决策会重定价利率、汇率、久期资产和风险资产。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "source": "Federal Reserve Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "event_type": "central_bank_decision",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "央行决策会重定价利率、汇率、久期资产和风险资产。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
       "event_type": "central_bank_decision",
       "importance_tier": 1,
       "impact_strength": "low",
@@ -157,95 +148,95 @@
   ],
   "asset_movers": [
     {
-      "symbol": "^VIX",
-      "group": "US_MACRO_MARKET",
-      "price": "21.47",
-      "one_day": "3.57%",
-      "five_day": "16.31%",
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "57.36",
+      "one_day": "-8.02%",
+      "five_day": "1.38%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "BZ=F",
+      "group": "COMMODITIES",
+      "price": "83.44",
+      "one_day": "-7.47%",
+      "five_day": "-8.94%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "BTC",
+      "group": "CRYPTO",
+      "price": "46,973.01",
+      "one_day": "-6.85%",
+      "five_day": "9.13%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "3690.HK",
+      "group": "HK_MARKET",
+      "price": "71.90",
+      "one_day": "6.13%",
+      "five_day": "12.43%",
       "trend": "range_bound",
       "direction": "up"
     },
     {
-      "symbol": "1211.HK",
-      "group": "HK_MARKET",
-      "price": "55.25",
-      "one_day": "3.37%",
-      "five_day": "-0.99%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "ETH",
-      "group": "CRYPTO",
-      "price": "1,463.14",
-      "one_day": "2.42%",
-      "five_day": "3.61%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "1810.HK",
-      "group": "HK_MARKET",
-      "price": "24.28",
-      "one_day": "-1.54%",
-      "five_day": "-0.65%",
+      "symbol": "CL=F",
+      "group": "COMMODITIES",
+      "price": "77.30",
+      "one_day": "-5.63%",
+      "five_day": "-7.04%",
       "trend": "strong_downtrend",
       "direction": "down"
     },
     {
       "symbol": "RIPPLE",
       "group": "CRYPTO",
-      "price": "0.80",
-      "one_day": "1.44%",
-      "five_day": "8.96%",
+      "price": "0.78",
+      "one_day": "-4.31%",
+      "five_day": "5.79%",
       "trend": "strong_downtrend",
-      "direction": "up"
+      "direction": "down"
     },
     {
-      "symbol": "BTC",
-      "group": "CRYPTO",
-      "price": "47,847.49",
-      "one_day": "1.16%",
-      "five_day": "5.47%",
-      "trend": "strong_downtrend",
-      "direction": "up"
+      "symbol": "QQQ",
+      "group": "US_EQUITY",
+      "price": "632.60",
+      "one_day": "-3.23%",
+      "five_day": "-5.89%",
+      "trend": "downtrend",
+      "direction": "down"
     },
     {
-      "symbol": "TLT",
-      "group": "US_MACRO_MARKET",
-      "price": "81.07",
-      "one_day": "0.86%",
-      "five_day": "1.59%",
-      "trend": "uptrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "3690.HK",
-      "group": "HK_MARKET",
-      "price": "67.75",
-      "one_day": "0.82%",
-      "five_day": "4.31%",
-      "trend": "range_bound",
-      "direction": "up"
+      "symbol": "DIA",
+      "group": "US_EQUITY",
+      "price": "491.58",
+      "one_day": "-3.16%",
+      "five_day": "-3.94%",
+      "trend": "downtrend",
+      "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-10/COMMODITIES_summary.png"
+      "src": "charts/2026-12-11/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-10/CRYPTO_summary.png"
+      "src": "charts/2026-12-11/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-10/HK_MARKET_summary.png"
+      "src": "charts/2026-12-11/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-10/US_EQUITY_summary.png"
+      "src": "charts/2026-12-11/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-10.html"
+  "latest_report_href": "reports/2026-12-11.html"
 }
