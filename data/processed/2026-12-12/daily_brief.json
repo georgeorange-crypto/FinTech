@@ -1,0 +1,2032 @@
+{
+  "date": "2026-12-12",
+  "executive_summary": "今日晨报重点关注：金融稳定信号可能放大跨资产波动，并影响央行反应函数。；财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。。跨资产方面，SPY 1D 0.25%；QQQ 1D 1.26%；^VIX 1D -11.36%；TLT 1D 0.28%；GC=F 1D -0.06%；CL=F 1D -5.75%；BTC 1D 1.70%；ETH 1D 1.09%；市场信号不足，暂不判断明确状态。政策、通胀、利率、美元、美债、能源和加密监管仍是主要观察线索。所有结论仅基于公开数据与短摘要整理，不构成投资建议。",
+  "market_overview": [
+    {
+      "symbol": "SPY",
+      "name": "SPY",
+      "group": "US_EQUITY",
+      "latest_close": 705.2899780273438,
+      "one_day_return": 0.002544389520033663,
+      "five_day_return": -0.03130155824574399,
+      "one_month_return": -0.07175480673646395,
+      "ytd_return": 0.0323784646142693,
+      "volatility_20d": 0.2772476097744283,
+      "ma_20": 725.2929992675781,
+      "ma_60": 751.9548288981119,
+      "rsi_14": 57.328157108217624,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "QQQ",
+      "name": "QQQ",
+      "group": "US_EQUITY",
+      "latest_close": 640.5700073242188,
+      "one_day_return": 0.012598849266314271,
+      "five_day_return": -0.021148769713593363,
+      "one_month_return": -0.07214866769939066,
+      "ytd_return": 0.04477102757313367,
+      "volatility_20d": 0.4197003211575033,
+      "ma_20": 651.3689971923828,
+      "ma_60": 697.1381673177083,
+      "rsi_14": 59.33720125618779,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "DIA",
+      "name": "DIA",
+      "group": "US_EQUITY",
+      "latest_close": 490.2099914550781,
+      "one_day_return": -0.0027869220769957126,
+      "five_day_return": -0.034183162950135126,
+      "one_month_return": -0.06526964157382809,
+      "ytd_return": 0.01360541427503037,
+      "volatility_20d": 0.21975137861921806,
+      "ma_20": 503.69849853515626,
+      "ma_60": 513.3624974568685,
+      "rsi_14": 57.52927935636757,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "IWM",
+      "name": "IWM",
+      "group": "US_EQUITY",
+      "latest_close": 263.25,
+      "one_day_return": -0.0033317111518735842,
+      "five_day_return": -0.045503946150967534,
+      "one_month_return": -0.0700837069290502,
+      "ytd_return": 0.05816384472909353,
+      "volatility_20d": 0.24918998748332036,
+      "ma_20": 270.3184982299805,
+      "ma_60": 276.11116689046224,
+      "rsi_14": 58.654857428348215,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "VTI",
+      "name": "VTI",
+      "group": "US_EQUITY",
+      "latest_close": 348.3800048828125,
+      "one_day_return": 0.0025612670104171453,
+      "five_day_return": -0.03200886137548886,
+      "one_month_return": -0.0691249034527388,
+      "ytd_return": 0.03588952874383655,
+      "volatility_20d": 0.2708285771769639,
+      "ma_20": 357.58499908447266,
+      "ma_60": 369.8683329264323,
+      "rsi_14": 58.196098893767044,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "^VIX",
+      "name": "^VIX",
+      "group": "US_MACRO_MARKET",
+      "latest_close": 23.25,
+      "one_day_return": -0.11361035433637134,
+      "five_day_return": 0.07291185593647076,
+      "one_month_return": 0.24331545729548587,
+      "ytd_return": 0.6023431863027395,
+      "volatility_20d": 2.2191075109422798,
+      "ma_20": 24.208499813079833,
+      "ma_60": 19.773499981562296,
+      "rsi_14": 43.979992126651204,
+      "trend_label": "range_bound"
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "name": "DX-Y.NYB",
+      "group": "US_MACRO_MARKET",
+      "latest_close": 105.51000213623047,
+      "one_day_return": -0.0015141103008163848,
+      "five_day_return": 0.005815067697602316,
+      "one_month_return": 0.025264778754238826,
+      "ytd_return": 0.07203824526713198,
+      "volatility_20d": 0.05041532120361658,
+      "ma_20": 104.34650001525878,
+      "ma_60": 102.6595002492269,
+      "rsi_14": 69.76751613263805,
+      "trend_label": "uptrend"
+    },
+    {
+      "symbol": "TLT",
+      "name": "TLT",
+      "group": "US_MACRO_MARKET",
+      "latest_close": 81.77999877929688,
+      "one_day_return": 0.002820303113821865,
+      "five_day_return": 0.015774395843605182,
+      "one_month_return": 0.010627788307113528,
+      "ytd_return": -0.060324027043981765,
+      "volatility_20d": 0.12031375654888635,
+      "ma_20": 80.69999961853027,
+      "ma_60": 80.2168332417806,
+      "rsi_14": 52.503803113343196,
+      "trend_label": "uptrend"
+    },
+    {
+      "symbol": "IEF",
+      "name": "IEF",
+      "group": "US_MACRO_MARKET",
+      "latest_close": 91.7300033569336,
+      "one_day_return": 0.002294653863310625,
+      "five_day_return": 0.009353060400578483,
+      "one_month_return": 0.008687056238384727,
+      "ytd_return": -0.04527475427998062,
+      "volatility_20d": 0.0675419260942781,
+      "ma_20": 91.05050010681153,
+      "ma_60": 90.61833381652832,
+      "rsi_14": 51.09892643501809,
+      "trend_label": "uptrend"
+    },
+    {
+      "symbol": "GC=F",
+      "name": "GC=F",
+      "group": "COMMODITIES",
+      "latest_close": 3743.699951171875,
+      "one_day_return": -0.0005606539668092658,
+      "five_day_return": -0.010467078250512074,
+      "one_month_return": -0.06419198820850514,
+      "ytd_return": -0.1353243101600865,
+      "volatility_20d": 0.31790268946302236,
+      "ma_20": 3716.7699951171876,
+      "ma_60": 3997.6716552734374,
+      "rsi_14": 67.51035415924676,
+      "trend_label": "range_bound"
+    },
+    {
+      "symbol": "SI=F",
+      "name": "SI=F",
+      "group": "COMMODITIES",
+      "latest_close": 43.29199981689453,
+      "one_day_return": -0.013917045822244845,
+      "five_day_return": -0.05233892061842138,
+      "one_month_return": -0.1655519480352372,
+      "ytd_return": -0.38641646399037366,
+      "volatility_20d": 0.5939372146158811,
+      "ma_20": 44.21819934844971,
+      "ma_60": 52.89178320566813,
+      "rsi_14": 57.001054786665435,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "CL=F",
+      "name": "CL=F",
+      "group": "COMMODITIES",
+      "latest_close": 77.19999694824219,
+      "one_day_return": -0.057502215886799934,
+      "five_day_return": -0.07155748007755469,
+      "one_month_return": -0.10782389879435639,
+      "ytd_return": 0.34682479691661716,
+      "volatility_20d": 0.393388661855923,
+      "ma_20": 83.4015007019043,
+      "ma_60": 90.88633359273275,
+      "rsi_14": 36.09515396003864,
+      "trend_label": "strong_downtrend"
+    },
+    {
+      "symbol": "BZ=F",
+      "name": "BZ=F",
+      "group": "COMMODITIES",
+      "latest_close": 84.7699966430664,
+      "one_day_return": -0.05999116925927617,
+      "five_day_return": -0.07486631906556862,
+      "one_month_return": -0.08613632286715212,
+      "ytd_return": 0.3953908912438915,
+      "volatility_20d": 0.34572239273032607,
+      "ma_20": 92.21900024414063,
+      "ma_60": 100.48166643778482,
+      "rsi_14": 33.84424540466739,
+      "trend_label": "strong_downtrend"
+    },
+    {
+      "symbol": "NG=F",
+      "name": "NG=F",
+      "group": "COMMODITIES",
+      "latest_close": 3.9709999561309814,
+      "one_day_return": -0.0007549121786898372,
+      "five_day_return": 0.10797986427437412,
+      "one_month_return": 0.23514776427513673,
+      "ytd_return": 0.0975676955875826,
+      "volatility_20d": 0.6496739688178877,
+      "ma_20": 3.4608999848365785,
+      "ma_60": 3.1698999921480815,
+      "rsi_14": 66.39344376712586,
+      "trend_label": "strong_uptrend"
+    },
+    {
+      "symbol": "HG=F",
+      "name": "HG=F",
+      "group": "COMMODITIES",
+      "latest_close": 5.388999938964844,
+      "one_day_return": -0.01570775655995127,
+      "five_day_return": -0.03388313506151608,
+      "one_month_return": -0.1411267781173956,
+      "ytd_return": -0.04450353430188203,
+      "volatility_20d": 0.3453941535408432,
+      "ma_20": 5.590925025939941,
+      "ma_60": 6.21127499739329,
+      "rsi_14": 46.58383966425928,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "^HSI",
+      "name": "^HSI",
+      "group": "HK_MARKET",
+      "latest_close": 22227.41015625,
+      "one_day_return": -0.008785932752609749,
+      "five_day_return": -0.002025337768217339,
+      "one_month_return": -0.07418776090354529,
+      "ytd_return": -0.15608577252692324,
+      "volatility_20d": 0.16442049020601907,
+      "ma_20": 22623.79033203125,
+      "ma_60": 23594.68955078125,
+      "rsi_14": 46.98168292077733,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "0700.HK",
+      "name": "0700.HK",
+      "group": "HK_MARKET",
+      "latest_close": 347.20001220703125,
+      "one_day_return": -0.00629645600424622,
+      "five_day_return": 0.038277567416790115,
+      "one_month_return": -0.12938810723516092,
+      "ytd_return": -0.4426966096195325,
+      "volatility_20d": 0.361285732803922,
+      "ma_20": 350.5399993896484,
+      "ma_60": 392.6799992879232,
+      "rsi_14": 52.16217041015624,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "9988.HK",
+      "name": "9988.HK",
+      "group": "HK_MARKET",
+      "latest_close": 84.4000015258789,
+      "one_day_return": -0.010551013993901126,
+      "five_day_return": 0.007761212249300264,
+      "one_month_return": -0.10021323262315984,
+      "ytd_return": -0.43355703673906776,
+      "volatility_20d": 0.43112107074583833,
+      "ma_20": 85.04250030517578,
+      "ma_60": 97.71083348592123,
+      "rsi_14": 53.67846720381445,
+      "trend_label": "downtrend"
+    },
+    {
+      "symbol": "3690.HK",
+      "name": "3690.HK",
+      "group": "HK_MARKET",
+      "latest_close": 71.9000015258789,
+      "one_day_return": 0.061254635068323404,
+      "five_day_return": 0.12431588222195411,
+      "one_month_return": -0.0027738828359888945,
+      "ytd_return": -0.31261947825297953,
+      "volatility_20d": 0.5285307610035633,
+      "ma_20": 67.00750064849854,
+      "ma_60": 70.99416675567628,
+      "rsi_14": 59.99999445135251,
+      "trend_label": "range_bound"
+    },
+    {
+      "symbol": "1810.HK",
+      "name": "1810.HK",
+      "group": "HK_MARKET",
+      "latest_close": 24.100000381469727,
+      "one_day_return": -0.007413521420317926,
+      "five_day_return": 0.0033305546287030197,
+      "one_month_return": -0.19613072883749583,
+      "ytd_return": -0.4016881551183996,
+      "volatility_20d": 0.380676288429741,
+      "ma_20": 26.377000045776366,
+      "ma_60": 26.650333309173583,
+      "rsi_14": 28.354418399598444,
+      "trend_label": "strong_downtrend"
+    },
+    {
+      "symbol": "1211.HK",
+      "name": "1211.HK",
+      "group": "HK_MARKET",
+      "latest_close": 56.150001525878906,
+      "one_day_return": 0.016289620377898828,
+      "five_day_return": 0.025570804125642166,
+      "one_month_return": -0.16876389357294408,
+      "ytd_return": -0.43139238961135284,
+      "volatility_20d": 0.4066571344517177,
+      "ma_20": 58.81500034332275,
+      "ma_60": 68.74666652679443,
+      "rsi_14": 37.34336079214145,
+      "trend_label": "strong_downtrend"
+    },
+    {
+      "symbol": "BTC",
+      "name": "bitcoin",
+      "group": "CRYPTO",
+      "latest_close": 47697.6324557347,
+      "one_day_return": 0.017017147137568855,
+      "five_day_return": 0.027889587723529896,
+      "one_month_return": -0.1890629944674862,
+      "ytd_return": -0.4553513295469581,
+      "volatility_20d": 0.8042909698908244,
+      "ma_20": 54386.04441565079,
+      "ma_60": 68454.4450155206,
+      "rsi_14": 29.841424871628348,
+      "trend_label": "strong_downtrend"
+    },
+    {
+      "symbol": "ETH",
+      "name": "ethereum",
+      "group": "CRYPTO",
+      "latest_close": 1464.375950658366,
+      "one_day_return": 0.010858659506845392,
+      "five_day_return": 0.023121430314759772,
+      "one_month_return": -0.09579047068622348,
+      "ytd_return": -0.5069488859290945,
+      "volatility_20d": 0.645992966449561,
+      "ma_20": 1575.0957522596823,
+      "ma_60": 1982.640268184521,
+      "rsi_14": 35.00539241185197,
+      "trend_label": "strong_downtrend"
+    },
+    {
+      "symbol": "SOLANA",
+      "name": "solana",
+      "group": "CRYPTO",
+      "latest_close": 58.05325561708786,
+      "one_day_return": 0.0017054339590778511,
+      "five_day_return": -0.050624639745196265,
+      "one_month_return": -0.15567663511306007,
+      "ytd_return": -0.5337876967967661,
+      "volatility_20d": 0.7645392948336691,
+      "ma_20": 66.1778421313566,
+      "ma_60": 83.15401220250304,
+      "rsi_14": 29.687556800675253,
+      "trend_label": "strong_downtrend"
+    },
+    {
+      "symbol": "BINANCECOIN",
+      "name": "binancecoin",
+      "group": "CRYPTO",
+      "latest_close": 449.9917949604503,
+      "one_day_return": 0.021499888931163946,
+      "five_day_return": -0.017963594589604615,
+      "one_month_return": -0.16611546641322938,
+      "ytd_return": -0.4783838096918317,
+      "volatility_20d": 0.7637868174374954,
+      "ma_20": 509.2613953328831,
+      "ma_60": 626.6258919361782,
+      "rsi_14": 28.410583871626528,
+      "trend_label": "strong_downtrend"
+    },
+    {
+      "symbol": "RIPPLE",
+      "name": "ripple",
+      "group": "CRYPTO",
+      "latest_close": 0.7813833139398573,
+      "one_day_return": 0.0009145062964905915,
+      "five_day_return": 0.015387767643418204,
+      "one_month_return": -0.14066701023187522,
+      "ytd_return": -0.5754574263316052,
+      "volatility_20d": 0.6380981540462042,
+      "ma_20": 0.8678004701640308,
+      "ma_60": 1.0796510416518472,
+      "rsi_14": 25.86100764274559,
+      "trend_label": "strong_downtrend"
+    }
+  ],
+  "top_news": [
+    {
+      "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+      "published_at": "2026-12-11T15:24:33Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+      "credibility_weight": 0.7,
+      "relevance_score": 115.8446,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "financial_stability",
+      "importance_tier": 1,
+      "human_importance_reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
+      "expected_market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+      "published_at": "2026-12-11T05:09:14Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+      "credibility_weight": 0.7,
+      "relevance_score": 114.7051,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "human_importance_reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "expected_market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "published_at": "2026-12-11T14:00:00-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "credibility_weight": 0.95,
+      "relevance_score": 74.9936,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "published_at": "2026-12-11T12:39:07-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "credibility_weight": 0.95,
+      "relevance_score": 74.8438,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "published_at": "2026-12-11T11:18:00-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+      "credibility_weight": 0.95,
+      "relevance_score": 74.6936,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "published_at": "2026-12-11T10:20:46-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "credibility_weight": 0.95,
+      "relevance_score": 74.5876,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "published_at": "2026-12-10T09:57:00-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "credibility_weight": 0.95,
+      "relevance_score": 71.8769,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "published_at": "2026-12-11T16:00:00Z",
+      "region": "US",
+      "category": "central_banks",
+      "language": "en",
+      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "credibility_weight": 1.0,
+      "relevance_score": 66.8103,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "published_at": "2026-12-11T19:52:02Z",
+      "region": "US",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "credibility_weight": 0.75,
+      "relevance_score": 30.49,
+      "related_assets": [
+        "BTC",
+        "DXY",
+        "GC=F",
+        "QQQ",
+        "SPY",
+        "TLT"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "DXY",
+          "asset_class": "fx",
+          "direction": "positive",
+          "strength": "high",
+          "reason": "通胀压力可能推高政策利率预期并支撑美元。"
+        },
+        {
+          "asset": "TLT",
+          "asset_class": "rates",
+          "direction": "negative",
+          "strength": "high",
+          "reason": "通胀上行通常推升收益率、压低长债价格。"
+        },
+        {
+          "asset": "QQQ",
+          "asset_class": "equity",
+          "direction": "negative",
+          "strength": "high",
+          "reason": "更高利率对成长股估值折现率不利。"
+        },
+        {
+          "asset": "SPY",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "名义增长可能支撑收入，但更高利率压制估值。"
+        },
+        {
+          "asset": "GC=F",
+          "asset_class": "commodity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "通胀对黄金是支撑，但实际利率上行会形成压力。"
+        },
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "抗通胀叙事和流动性收紧可能相互抵消。"
+        }
+      ],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "affected_regions": [
+        "US"
+      ],
+      "affected_asset_classes": [
+        "commodity",
+        "crypto",
+        "equity",
+        "fx",
+        "rates"
+      ],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+      "published_at": "2026-12-11T06:06:46Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+      "credibility_weight": 0.7,
+      "relevance_score": 24.8117,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": false
+    }
+  ],
+  "policy_watch": [
+    {
+      "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+      "published_at": "2026-12-11T15:24:33Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+      "credibility_weight": 0.7,
+      "relevance_score": 115.8446,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "financial_stability",
+      "importance_tier": 1,
+      "human_importance_reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
+      "expected_market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+      "published_at": "2026-12-11T05:09:14Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+      "credibility_weight": 0.7,
+      "relevance_score": 114.7051,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "human_importance_reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "expected_market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "published_at": "2026-12-11T14:00:00-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "credibility_weight": 0.95,
+      "relevance_score": 74.9936,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "published_at": "2026-12-11T12:39:07-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "credibility_weight": 0.95,
+      "relevance_score": 74.8438,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "published_at": "2026-12-11T11:18:00-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+      "credibility_weight": 0.95,
+      "relevance_score": 74.6936,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "published_at": "2026-12-11T10:20:46-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "credibility_weight": 0.95,
+      "relevance_score": 74.5876,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "published_at": "2026-12-10T09:57:00-05:00",
+      "region": "US",
+      "category": "crypto_policy",
+      "language": "en",
+      "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "credibility_weight": 0.95,
+      "relevance_score": 71.8769,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": true
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "published_at": "2026-12-11T16:00:00Z",
+      "region": "US",
+      "category": "central_banks",
+      "language": "en",
+      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "credibility_weight": 1.0,
+      "relevance_score": 66.8103,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "human_importance_reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "expected_market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "affected_regions": [
+        "China",
+        "EU",
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": true
+    }
+  ],
+  "background_materials": [
+    {
+      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "published_at": "2026-12-12T01:02:00Z",
+      "region": "US",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+      "credibility_weight": 0.7,
+      "relevance_score": 18.914,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "US"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "published_at": "2026-12-11T22:23:00Z",
+      "region": "US",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
+      "credibility_weight": 0.7,
+      "relevance_score": -1.3805,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "routine_announcement",
+      "importance_tier": 3,
+      "human_importance_reason": "普通统计表、账户或例行公告通常不构成市场主线。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "US",
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": true,
+      "is_market_moving": false
+    },
+    {
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "published_at": "2026-12-11T21:41:00Z",
+      "region": "US",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked",
+      "credibility_weight": 0.7,
+      "relevance_score": 18.5418,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "US"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "published_at": "2026-12-11T19:52:02Z",
+      "region": "US",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "credibility_weight": 0.75,
+      "relevance_score": 30.49,
+      "related_assets": [
+        "BTC",
+        "DXY",
+        "GC=F",
+        "QQQ",
+        "SPY",
+        "TLT"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "DXY",
+          "asset_class": "fx",
+          "direction": "positive",
+          "strength": "high",
+          "reason": "通胀压力可能推高政策利率预期并支撑美元。"
+        },
+        {
+          "asset": "TLT",
+          "asset_class": "rates",
+          "direction": "negative",
+          "strength": "high",
+          "reason": "通胀上行通常推升收益率、压低长债价格。"
+        },
+        {
+          "asset": "QQQ",
+          "asset_class": "equity",
+          "direction": "negative",
+          "strength": "high",
+          "reason": "更高利率对成长股估值折现率不利。"
+        },
+        {
+          "asset": "SPY",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "名义增长可能支撑收入，但更高利率压制估值。"
+        },
+        {
+          "asset": "GC=F",
+          "asset_class": "commodity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "通胀对黄金是支撑，但实际利率上行会形成压力。"
+        },
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "抗通胀叙事和流动性收紧可能相互抵消。"
+        }
+      ],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "affected_regions": [
+        "US"
+      ],
+      "affected_asset_classes": [
+        "commodity",
+        "crypto",
+        "equity",
+        "fx",
+        "rates"
+      ],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "published_at": "2026-12-11T15:54:34Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "credibility_weight": 0.7,
+      "relevance_score": 17.9002,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Reports of bitcoin's death have always been greatly exaggerated",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
+      "published_at": "2026-12-11T14:45:41Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Reports of bitcoin's death have always been greatly exaggerated",
+      "credibility_weight": 0.7,
+      "relevance_score": 17.7726,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
+      "published_at": "2026-12-11T12:15:38Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+      "credibility_weight": 0.7,
+      "relevance_score": 17.4948,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+      "published_at": "2026-12-11T11:02:33Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "credibility_weight": 0.7,
+      "relevance_score": 17.3594,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+      "published_at": "2026-12-11T10:27:34Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
+      "credibility_weight": 0.7,
+      "relevance_score": 17.2947,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+      "published_at": "2026-12-11T06:06:46Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+      "credibility_weight": 0.7,
+      "relevance_score": 24.8117,
+      "related_assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ],
+      "impact_direction": "mixed",
+      "impact_strength": "high",
+      "asset_impacts": [
+        {
+          "asset": "BTC",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。"
+        },
+        {
+          "asset": "ETH",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "监管框架会影响 ETH 产品化和机构参与度。"
+        },
+        {
+          "asset": "COIN",
+          "asset_class": "equity",
+          "direction": "mixed",
+          "strength": "medium",
+          "reason": "监管清晰度和执法风险会影响交易平台估值。"
+        },
+        {
+          "asset": "crypto market",
+          "asset_class": "crypto",
+          "direction": "mixed",
+          "strength": "high",
+          "reason": "信息影响整个加密市场结构，但方向取决于细节。"
+        }
+      ],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [
+        "crypto",
+        "equity"
+      ],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+      "published_at": "2026-12-11T05:50:37Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+      "credibility_weight": 0.7,
+      "relevance_score": 16.7818,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
+      "published_at": "2026-12-11T05:31:40Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+      "credibility_weight": 0.7,
+      "relevance_score": 16.7467,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+      "published_at": "2026-12-11T05:08:46Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+      "credibility_weight": 0.7,
+      "relevance_score": 16.7043,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Semiannual Report on Currency and Monetary Control (Summary)",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "published_at": "2026-12-11T14:00:00+09:00",
+      "region": "Japan",
+      "category": "central_banks",
+      "language": "en",
+      "summary": "Semiannual Report on Currency and Monetary Control (Summary)",
+      "credibility_weight": 1.0,
+      "relevance_score": 17.5881,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "Japan"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
+      "published_at": "2026-12-10T17:02:39Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
+      "credibility_weight": 0.7,
+      "relevance_score": 15.3596,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve Press Releases",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "published_at": "2026-12-10T16:45:00Z",
+      "region": "US",
+      "category": "central_banks",
+      "language": "en",
+      "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "credibility_weight": 1.0,
+      "relevance_score": 16.2269,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "US"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+      "published_at": "2026-12-10T16:25:10Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+      "credibility_weight": 0.7,
+      "relevance_score": 15.2902,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    },
+    {
+      "title": "Selling everything is not a security plan",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
+      "published_at": "2026-12-10T15:13:14Z",
+      "region": "global",
+      "category": "financial_media_public",
+      "language": "en",
+      "summary": "Selling everything is not a security plan",
+      "credibility_weight": 0.7,
+      "relevance_score": 15.157,
+      "related_assets": [],
+      "impact_direction": "unknown",
+      "impact_strength": "low",
+      "asset_impacts": [],
+      "event_type": "other",
+      "importance_tier": 3,
+      "human_importance_reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "expected_market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "affected_regions": [
+        "global"
+      ],
+      "affected_asset_classes": [],
+      "is_routine": false,
+      "is_market_moving": false
+    }
+  ],
+  "market_narrative": {
+    "regime": "unknown",
+    "summary_cn": "市场信号不足，暂不判断明确状态。",
+    "key_moves": [
+      "QQQ 上涨 1.26%",
+      "VIX 下跌 -11.36%",
+      "Oil 下跌 -5.75%"
+    ],
+    "contradictions": [],
+    "watch_points": [
+      "关注后续数据是否确认当前跨资产信号。"
+    ]
+  },
+  "top_themes": [
+    "financial_stability: Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+    "fiscal_policy: KuCoin calls EU sanctions plan confusing, says it was never heard",
+    "regulation: SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions"
+  ],
+  "asset_charts": {
+    "SPY": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/SPY.png",
+    "QQQ": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/QQQ.png",
+    "DIA": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/DIA.png",
+    "IWM": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/IWM.png",
+    "VTI": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/VTI.png",
+    "^VIX": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/VIX.png",
+    "DX-Y.NYB": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/DX-Y.NYB.png",
+    "TLT": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/TLT.png",
+    "IEF": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/IEF.png",
+    "GC=F": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/GC_F.png",
+    "SI=F": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/SI_F.png",
+    "CL=F": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/CL_F.png",
+    "BZ=F": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/BZ_F.png",
+    "NG=F": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/NG_F.png",
+    "HG=F": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/HG_F.png",
+    "^HSI": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/HSI.png",
+    "0700.HK": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/0700.HK.png",
+    "9988.HK": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/9988.HK.png",
+    "3690.HK": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/3690.HK.png",
+    "1810.HK": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/1810.HK.png",
+    "1211.HK": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/1211.HK.png",
+    "BTC": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/BTC.png",
+    "ETH": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/ETH.png",
+    "SOLANA": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/SOLANA.png",
+    "BINANCECOIN": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/BINANCECOIN.png",
+    "RIPPLE": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/RIPPLE.png",
+    "COMMODITIES_summary": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/COMMODITIES_summary.png",
+    "CRYPTO_summary": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/CRYPTO_summary.png",
+    "HK_MARKET_summary": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/HK_MARKET_summary.png",
+    "US_EQUITY_summary": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/US_EQUITY_summary.png",
+    "US_MACRO_MARKET_summary": "/home/runner/work/FinTech/FinTech/charts/2026-12-12/US_MACRO_MARKET_summary.png"
+  },
+  "wall_street_public_views": [],
+  "today_calendar": [
+    "经济数据：暂无可靠公开日历数据；如配置经济日历源后可自动填充。",
+    "央行讲话：暂无可靠公开日历数据；重点跟踪 Fed、ECB、BoJ、PBOC 官网 RSS。",
+    "财报：暂无可靠数据。",
+    "政策事件：暂无可靠数据。",
+    "风险提醒：关注数据源失败项、突发地缘风险、利率和美元的二阶反应。"
+  ],
+  "learning_notes": [
+    {
+      "term": "inflation expectations",
+      "zh": "通胀预期，指家庭、企业或市场对未来通胀的预估。",
+      "example": "Inflation expectations can shape wage bargaining and bond yields."
+    },
+    {
+      "term": "real yield",
+      "zh": "实际收益率，名义利率扣除通胀预期后的收益率。",
+      "example": "Gold often reacts more to real yields than nominal yields."
+    },
+    {
+      "term": "risk-off",
+      "zh": "避险模式，资金偏向美元、国债、黄金等防御资产。",
+      "example": "A geopolitical shock can push markets into risk-off mode."
+    },
+    {
+      "term": "market structure",
+      "zh": "市场结构，指交易、托管、清算、ETF、监管等制度安排。",
+      "example": "Crypto market structure rules can affect institutional participation."
+    },
+    {
+      "term": "terminal rate",
+      "zh": "终端利率，市场预期本轮加息周期的最高政策利率。",
+      "example": "A higher terminal rate can pressure growth stocks."
+    },
+    {
+      "term": "soft landing",
+      "zh": "软着陆，指通胀回落而经济避免明显衰退。",
+      "example": "Markets often rally when data support a soft landing."
+    }
+  ],
+  "disclaimers": [
+    "Not financial advice / 非投资建议。",
+    "仅使用公开数据、公开 RSS 摘要和用户自有文件；不绕过任何付费墙。"
+  ]
+}
