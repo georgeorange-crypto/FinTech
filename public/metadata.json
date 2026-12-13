@@ -1,13 +1,15 @@
 {
-  "latest_date": "2026-12-12",
-  "market_data_date": "2026-12-12",
-  "chart_date": "2026-12-12",
+  "latest_date": "2026-12-13",
+  "market_data_date": "2026-12-13",
+  "chart_date": "2026-12-13",
   "regime": "unknown",
   "regime_summary": "市场信号不足，暂不判断明确状态。",
   "key_moves": [
     "QQQ 上涨 1.26%",
     "VIX 下跌 -11.36%",
-    "Oil 下跌 -5.75%"
+    "Oil 下跌 -5.75%",
+    "BTC 上涨 2.79%",
+    "ETH 上涨 2.58%"
   ],
   "watch_points": [
     "关注后续数据是否确认当前跨资产信号。"
@@ -27,7 +29,7 @@
     },
     {
       "label": "BTC",
-      "value": "1.70%"
+      "value": "2.79%"
     },
     {
       "label": "Gold",
@@ -39,16 +41,34 @@
     }
   ],
   "top_themes": [
+    "geopolitical_risk: The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
     "financial_stability: Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
-    "fiscal_policy: KuCoin calls EU sanctions plan confusing, says it was never heard",
     "regulation: SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions"
   ],
   "news_counts": {
-    "must_read": 10,
-    "policy_watch": 8,
-    "background": 18
+    "must_read": 9,
+    "policy_watch": 6,
+    "background": 12
   },
   "focus_news": [
+    {
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "event_type": "geopolitical_risk",
+      "importance_tier": 1,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "地缘风险可能推升避险需求、能源价格和市场波动率。",
+      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "assets": [
+        "BTC",
+        "DXY",
+        "GC=F",
+        "QQQ",
+        "SPY"
+      ]
+    },
     {
       "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
       "source": "CoinDesk",
@@ -58,18 +78,6 @@
       "impact_strength": "low",
       "impact_direction": "unknown",
       "reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
       "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
       "assets": []
     },
@@ -122,21 +130,26 @@
       "assets": []
     },
     {
-      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
       "source": "SEC Press Releases",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
       "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
@@ -162,6 +175,15 @@
       "direction": "down"
     },
     {
+      "symbol": "BZ=F",
+      "group": "COMMODITIES",
+      "price": "83.04",
+      "one_day": "-7.92%",
+      "five_day": "-9.37%",
+      "trend": "strong_downtrend",
+      "direction": "down"
+    },
+    {
       "symbol": "3690.HK",
       "group": "HK_MARKET",
       "price": "71.90",
@@ -169,15 +191,6 @@
       "five_day": "12.43%",
       "trend": "range_bound",
       "direction": "up"
-    },
-    {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "84.77",
-      "one_day": "-6.00%",
-      "five_day": "-7.49%",
-      "trend": "strong_downtrend",
-      "direction": "down"
     },
     {
       "symbol": "CL=F",
@@ -189,59 +202,59 @@
       "direction": "down"
     },
     {
-      "symbol": "BINANCECOIN",
-      "group": "CRYPTO",
-      "price": "449.99",
-      "one_day": "2.15%",
-      "five_day": "-1.80%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
       "symbol": "BTC",
       "group": "CRYPTO",
-      "price": "47,697.63",
-      "one_day": "1.70%",
-      "five_day": "2.79%",
+      "price": "48,258.07",
+      "one_day": "2.79%",
+      "five_day": "1.77%",
       "trend": "strong_downtrend",
       "direction": "up"
     },
     {
-      "symbol": "1211.HK",
-      "group": "HK_MARKET",
-      "price": "56.15",
+      "symbol": "ETH",
+      "group": "CRYPTO",
+      "price": "1,486.52",
+      "one_day": "2.58%",
+      "five_day": "2.98%",
+      "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "BINANCECOIN",
+      "group": "CRYPTO",
+      "price": "453.38",
+      "one_day": "1.75%",
+      "five_day": "0.74%",
+      "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "RIPPLE",
+      "group": "CRYPTO",
+      "price": "0.79",
       "one_day": "1.63%",
-      "five_day": "2.56%",
+      "five_day": "0.02%",
       "trend": "strong_downtrend",
       "direction": "up"
-    },
-    {
-      "symbol": "HG=F",
-      "group": "COMMODITIES",
-      "price": "5.39",
-      "one_day": "-1.57%",
-      "five_day": "-3.39%",
-      "trend": "downtrend",
-      "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-12/COMMODITIES_summary.png"
+      "src": "charts/2026-12-13/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-12/CRYPTO_summary.png"
+      "src": "charts/2026-12-13/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-12/HK_MARKET_summary.png"
+      "src": "charts/2026-12-13/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-12/US_EQUITY_summary.png"
+      "src": "charts/2026-12-13/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-12.html"
+  "latest_report_href": "reports/2026-12-13.html"
 }
