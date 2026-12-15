@@ -1,12 +1,15 @@
 {
-  "latest_date": "2026-12-14",
-  "market_data_date": "2026-12-14",
-  "chart_date": "2026-12-14",
+  "latest_date": "2026-12-15",
+  "market_data_date": "2026-12-15",
+  "chart_date": "2026-12-15",
   "regime": "unknown",
   "regime_summary": "市场信号不足，暂不判断明确状态。",
   "key_moves": [
-    "QQQ 上涨 1.26%",
-    "Gold 下跌 -0.68%"
+    "SPY 下跌 -0.45%",
+    "Gold 上涨 0.65%",
+    "Oil 下跌 -1.73%",
+    "BTC 下跌 -5.03%",
+    "ETH 下跌 -5.56%"
   ],
   "watch_points": [
     "关注后续数据是否确认当前跨资产信号。"
@@ -14,65 +17,66 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "0.25%"
+      "value": "-0.45%"
     },
     {
       "label": "QQQ",
-      "value": "1.26%"
+      "value": "0.05%"
     },
     {
       "label": "VIX",
-      "value": "-1.63%"
+      "value": "2.48%"
     },
     {
       "label": "BTC",
-      "value": "-1.71%"
+      "value": "-5.03%"
     },
     {
       "label": "Gold",
-      "value": "-0.68%"
+      "value": "0.65%"
     },
     {
       "label": "Oil",
-      "value": "0.93%"
+      "value": "-1.73%"
     }
   ],
   "top_themes": [
-    "geopolitical_risk: The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse."
+    "fiscal_policy: SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+    "central_bank_speech: St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+    "crypto_market_structure: U.S. application window opens for stablecoin issuers, and OCC urges rapid action"
   ],
   "news_counts": {
-    "must_read": 3,
-    "policy_watch": 0,
-    "background": 14
+    "must_read": 7,
+    "policy_watch": 4,
+    "background": 18
   },
   "focus_news": [
     {
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "event_type": "geopolitical_risk",
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "event_type": "fiscal_policy",
       "importance_tier": 1,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "地缘风险可能推升避险需求、能源价格和市场波动率。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
+        "COIN",
+        "ETH",
+        "crypto market"
       ]
     },
     {
-      "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-      "event_type": "other",
-      "importance_tier": 3,
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "event_type": "central_bank_speech",
+      "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
       "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
       "assets": [
         "BTC",
@@ -83,110 +87,180 @@
       ]
     },
     {
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "event_type": "other",
-      "importance_tier": 3,
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "event_type": "crypto_market_structure",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "event_type": "earnings",
+      "importance_tier": 2,
       "impact_strength": "low",
       "impact_direction": "unknown",
-      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
-      "market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
       "assets": []
     }
   ],
-  "policy_news": [],
-  "asset_movers": [
+  "policy_news": [
     {
-      "symbol": "1211.HK",
-      "group": "HK_MARKET",
-      "price": "59.40",
-      "one_day": "5.79%",
-      "five_day": "5.23%",
-      "trend": "range_bound",
-      "direction": "up"
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
     },
     {
-      "symbol": "1810.HK",
-      "group": "HK_MARKET",
-      "price": "25.20",
-      "one_day": "4.56%",
-      "five_day": "4.13%",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "event_type": "central_bank_speech",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "assets": [
+        "BTC",
+        "DXY",
+        "GC=F",
+        "QQQ",
+        "SPY"
+      ]
+    },
+    {
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "event_type": "crypto_market_structure",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    }
+  ],
+  "asset_movers": [
+    {
+      "symbol": "ETH",
+      "group": "CRYPTO",
+      "price": "1,387.40",
+      "one_day": "-5.56%",
+      "five_day": "-8.12%",
       "trend": "strong_downtrend",
-      "direction": "up"
+      "direction": "down"
+    },
+    {
+      "symbol": "RIPPLE",
+      "group": "CRYPTO",
+      "price": "0.75",
+      "one_day": "-5.07%",
+      "five_day": "-8.51%",
+      "trend": "strong_downtrend",
+      "direction": "down"
     },
     {
       "symbol": "BTC",
       "group": "CRYPTO",
-      "price": "46,801.82",
-      "one_day": "-1.71%",
-      "five_day": "-1.05%",
+      "price": "45,184.54",
+      "one_day": "-5.03%",
+      "five_day": "-10.39%",
       "trend": "strong_downtrend",
       "direction": "down"
-    },
-    {
-      "symbol": "^VIX",
-      "group": "US_MACRO_MARKET",
-      "price": "22.87",
-      "one_day": "-1.63%",
-      "five_day": "-1.68%",
-      "trend": "range_bound",
-      "direction": "down"
-    },
-    {
-      "symbol": "QQQ",
-      "group": "US_EQUITY",
-      "price": "640.57",
-      "one_day": "1.26%",
-      "five_day": "-2.11%",
-      "trend": "downtrend",
-      "direction": "up"
     },
     {
       "symbol": "BINANCECOIN",
       "group": "CRYPTO",
-      "price": "444.14",
-      "one_day": "-1.24%",
-      "five_day": "-0.51%",
+      "price": "432.60",
+      "one_day": "-3.68%",
+      "five_day": "-5.54%",
       "trend": "strong_downtrend",
       "direction": "down"
     },
     {
-      "symbol": "0700.HK",
-      "group": "HK_MARKET",
-      "price": "351.20",
-      "one_day": "1.15%",
-      "five_day": "3.54%",
-      "trend": "range_bound",
-      "direction": "up"
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "55.49",
+      "one_day": "-3.37%",
+      "five_day": "-11.01%",
+      "trend": "strong_downtrend",
+      "direction": "down"
     },
     {
       "symbol": "BZ=F",
       "group": "COMMODITIES",
-      "price": "83.85",
-      "one_day": "-1.09%",
-      "five_day": "-6.72%",
+      "price": "81.96",
+      "one_day": "-3.33%",
+      "five_day": "-9.69%",
       "trend": "strong_downtrend",
       "direction": "down"
+    },
+    {
+      "symbol": "SI=F",
+      "group": "COMMODITIES",
+      "price": "42.99",
+      "one_day": "3.03%",
+      "five_day": "-4.29%",
+      "trend": "downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "^VIX",
+      "group": "US_MACRO_MARKET",
+      "price": "25.22",
+      "one_day": "2.48%",
+      "five_day": "15.53%",
+      "trend": "uptrend",
+      "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-14/COMMODITIES_summary.png"
+      "src": "charts/2026-12-15/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-14/CRYPTO_summary.png"
+      "src": "charts/2026-12-15/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-14/HK_MARKET_summary.png"
+      "src": "charts/2026-12-15/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-14/US_EQUITY_summary.png"
+      "src": "charts/2026-12-15/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-14.html"
+  "latest_report_href": "reports/2026-12-15.html"
 }
