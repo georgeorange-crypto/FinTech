@@ -1,72 +1,68 @@
 {
-  "latest_date": "2026-12-16",
-  "market_data_date": "2026-12-16",
-  "chart_date": "2026-12-16",
-  "regime": "unknown",
-  "regime_summary": "市场信号不足，暂不判断明确状态。",
+  "latest_date": "2026-12-17",
+  "market_data_date": "2026-12-17",
+  "chart_date": "2026-12-17",
+  "regime": "dollar_liquidity_tightening",
+  "regime_summary": "美元走强并压制风险资产，市场可能在交易美元流动性收紧。",
   "key_moves": [
-    "SPY 下跌 -1.11%",
-    "QQQ 下跌 -1.37%",
-    "TLT 上涨 0.68%",
-    "Gold 下跌 -1.62%",
-    "BTC 下跌 -4.08%"
+    "SPY 下跌 -1.27%",
+    "QQQ 下跌 -0.83%",
+    "VIX 下跌 -6.42%",
+    "DXY 上涨 0.74%",
+    "Gold 下跌 -1.32%",
+    "Oil 上涨 4.13%"
   ],
   "watch_points": [
-    "关注后续数据是否确认当前跨资产信号。"
+    "关注离岸美元、亚洲货币和新兴市场资产反应。"
   ],
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "-1.11%"
+      "value": "-1.27%"
     },
     {
       "label": "QQQ",
-      "value": "-1.37%"
+      "value": "-0.83%"
     },
     {
       "label": "VIX",
-      "value": "-1.54%"
+      "value": "-6.42%"
     },
     {
       "label": "BTC",
-      "value": "-4.08%"
+      "value": "1.64%"
     },
     {
       "label": "Gold",
-      "value": "-1.62%"
+      "value": "-1.32%"
     },
     {
       "label": "Oil",
-      "value": "0.07%"
+      "value": "4.13%"
     }
   ],
   "top_themes": [
-    "fiscal_policy: SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+    "fiscal_policy: Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
     "central_bank_speech: New York Fed President Williams points to more rate hikes, cites AI's impact",
-    "central_bank_speech: St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation"
+    "regulation: SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election"
   ],
   "news_counts": {
-    "must_read": 10,
-    "policy_watch": 9,
-    "background": 14
+    "must_read": 8,
+    "policy_watch": 5,
+    "background": 15
   },
   "focus_news": [
     {
-      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
       "event_type": "fiscal_policy",
       "importance_tier": 1,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
+      "impact_strength": "low",
+      "impact_direction": "unknown",
       "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -87,21 +83,20 @@
       ]
     },
     {
-      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "event_type": "central_bank_speech",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
+        "COIN",
+        "ETH",
+        "crypto market"
       ]
     },
     {
@@ -124,21 +119,16 @@
   ],
   "policy_news": [
     {
-      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
       "event_type": "fiscal_policy",
       "importance_tier": 1,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
+      "impact_strength": "low",
+      "impact_direction": "unknown",
       "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -159,94 +149,93 @@
       ]
     },
     {
-      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "event_type": "central_bank_speech",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
+        "COIN",
+        "ETH",
+        "crypto market"
       ]
     }
   ],
   "asset_movers": [
     {
-      "symbol": "1211.HK",
-      "group": "HK_MARKET",
-      "price": "55.55",
-      "one_day": "-4.47%",
-      "five_day": "3.93%",
-      "trend": "downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "BTC",
-      "group": "CRYPTO",
-      "price": "43,846.84",
-      "one_day": "-4.08%",
-      "five_day": "-6.51%",
-      "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "3690.HK",
-      "group": "HK_MARKET",
-      "price": "68.95",
-      "one_day": "-2.13%",
-      "five_day": "2.60%",
+      "symbol": "^VIX",
+      "group": "US_MACRO_MARKET",
+      "price": "23.77",
+      "one_day": "-6.42%",
+      "five_day": "14.66%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
-      "symbol": "SI=F",
+      "symbol": "CL=F",
       "group": "COMMODITIES",
-      "price": "42.06",
-      "one_day": "-2.04%",
-      "five_day": "-7.49%",
-      "trend": "downtrend",
-      "direction": "down"
+      "price": "79.22",
+      "one_day": "4.13%",
+      "five_day": "-3.40%",
+      "trend": "strong_downtrend",
+      "direction": "up"
     },
     {
-      "symbol": "9988.HK",
-      "group": "HK_MARKET",
-      "price": "82.10",
-      "one_day": "-1.97%",
-      "five_day": "-4.31%",
+      "symbol": "HG=F",
+      "group": "COMMODITIES",
+      "price": "5.41",
+      "one_day": "3.17%",
+      "five_day": "-3.03%",
       "trend": "downtrend",
-      "direction": "down"
+      "direction": "up"
+    },
+    {
+      "symbol": "BZ=F",
+      "group": "COMMODITIES",
+      "price": "85.48",
+      "one_day": "2.78%",
+      "five_day": "-4.70%",
+      "trend": "strong_downtrend",
+      "direction": "up"
     },
     {
       "symbol": "NG=F",
       "group": "COMMODITIES",
       "price": "3.93",
-      "one_day": "1.92%",
-      "five_day": "7.62%",
+      "one_day": "2.10%",
+      "five_day": "7.81%",
       "trend": "strong_uptrend",
       "direction": "up"
     },
     {
-      "symbol": "BINANCECOIN",
-      "group": "CRYPTO",
-      "price": "426.85",
-      "one_day": "-1.85%",
-      "five_day": "-3.10%",
+      "symbol": "3690.HK",
+      "group": "HK_MARKET",
+      "price": "67.80",
+      "one_day": "-1.67%",
+      "five_day": "0.07%",
+      "trend": "range_bound",
+      "direction": "down"
+    },
+    {
+      "symbol": "IWM",
+      "group": "US_EQUITY",
+      "price": "256.57",
+      "one_day": "-1.67%",
+      "five_day": "-5.15%",
       "trend": "strong_downtrend",
       "direction": "down"
     },
     {
-      "symbol": "1810.HK",
+      "symbol": "^HSI",
       "group": "HK_MARKET",
-      "price": "24.64",
-      "one_day": "-1.83%",
-      "five_day": "-0.08%",
+      "price": "21,761.81",
+      "one_day": "-1.65%",
+      "five_day": "-3.04%",
       "trend": "strong_downtrend",
       "direction": "down"
     }
@@ -254,20 +243,20 @@
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-16/COMMODITIES_summary.png"
+      "src": "charts/2026-12-17/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-16/CRYPTO_summary.png"
+      "src": "charts/2026-12-17/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-16/HK_MARKET_summary.png"
+      "src": "charts/2026-12-17/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-16/US_EQUITY_summary.png"
+      "src": "charts/2026-12-17/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-16.html"
+  "latest_report_href": "reports/2026-12-17.html"
 }
