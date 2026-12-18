@@ -1,61 +1,64 @@
 {
-  "latest_date": "2026-12-17",
-  "market_data_date": "2026-12-17",
-  "chart_date": "2026-12-17",
-  "regime": "dollar_liquidity_tightening",
-  "regime_summary": "美元走强并压制风险资产，市场可能在交易美元流动性收紧。",
+  "latest_date": "2026-12-18",
+  "market_data_date": "2026-12-18",
+  "chart_date": "2026-12-18",
+  "regime": "risk_on",
+  "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
   "key_moves": [
-    "SPY 下跌 -1.27%",
-    "QQQ 下跌 -0.83%",
-    "VIX 下跌 -6.42%",
-    "DXY 上涨 0.74%",
-    "Gold 下跌 -1.32%",
-    "Oil 上涨 4.13%"
+    "SPY 上涨 1.10%",
+    "QQQ 上涨 1.98%",
+    "VIX 下跌 -14.26%",
+    "TLT 下跌 -0.84%",
+    "DXY 下跌 -0.61%",
+    "Gold 上涨 2.15%",
+    "Oil 上涨 2.74%",
+    "BTC 上涨 2.74%",
+    "ETH 上涨 6.62%"
   ],
   "watch_points": [
-    "关注离岸美元、亚洲货币和新兴市场资产反应。"
+    "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
   ],
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "-1.27%"
+      "value": "1.10%"
     },
     {
       "label": "QQQ",
-      "value": "-0.83%"
+      "value": "1.98%"
     },
     {
       "label": "VIX",
-      "value": "-6.42%"
+      "value": "-14.26%"
     },
     {
       "label": "BTC",
-      "value": "1.64%"
+      "value": "2.74%"
     },
     {
       "label": "Gold",
-      "value": "-1.32%"
+      "value": "2.15%"
     },
     {
       "label": "Oil",
-      "value": "4.13%"
+      "value": "2.74%"
     }
   ],
   "top_themes": [
-    "fiscal_policy: Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-    "central_bank_speech: New York Fed President Williams points to more rate hikes, cites AI's impact",
-    "regulation: SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election"
+    "fiscal_policy: EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+    "financial_stability: Small businesses are betting against their own losses. Here’s how it could pay off",
+    "crypto_market_structure: UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027"
   ],
   "news_counts": {
-    "must_read": 8,
-    "policy_watch": 5,
+    "must_read": 10,
+    "policy_watch": 6,
     "background": 15
   },
   "focus_news": [
     {
-      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
       "event_type": "fiscal_policy",
       "importance_tier": 1,
       "impact_strength": "low",
@@ -65,32 +68,26 @@
       "assets": []
     },
     {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
       "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "event_type": "central_bank_speech",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
-      "assets": [
-        "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
-      ]
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "event_type": "financial_stability",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-      "event_type": "regulation",
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "event_type": "crypto_market_structure",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
       "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
@@ -100,9 +97,9 @@
       ]
     },
     {
-      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
       "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
       "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
@@ -119,9 +116,9 @@
   ],
   "policy_news": [
     {
-      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
       "event_type": "fiscal_policy",
       "importance_tier": 1,
       "impact_strength": "low",
@@ -131,32 +128,26 @@
       "assets": []
     },
     {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
       "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "event_type": "central_bank_speech",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
-      "assets": [
-        "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
-      ]
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "event_type": "financial_stability",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-      "event_type": "regulation",
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "event_type": "crypto_market_structure",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
       "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
@@ -170,93 +161,93 @@
     {
       "symbol": "^VIX",
       "group": "US_MACRO_MARKET",
-      "price": "23.77",
-      "one_day": "-6.42%",
-      "five_day": "14.66%",
+      "price": "20.38",
+      "one_day": "-14.26%",
+      "five_day": "-22.30%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
-      "symbol": "CL=F",
+      "symbol": "NG=F",
       "group": "COMMODITIES",
-      "price": "79.22",
-      "one_day": "4.13%",
-      "five_day": "-3.40%",
+      "price": "3.63",
+      "one_day": "-6.83%",
+      "five_day": "-8.63%",
+      "trend": "uptrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "ETH",
+      "group": "CRYPTO",
+      "price": "1,449.18",
+      "one_day": "6.62%",
+      "five_day": "-0.61%",
       "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "RIPPLE",
+      "group": "CRYPTO",
+      "price": "0.77",
+      "one_day": "5.26%",
+      "five_day": "-0.77%",
+      "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "SI=F",
+      "group": "COMMODITIES",
+      "price": "43.47",
+      "one_day": "5.05%",
+      "five_day": "-0.99%",
+      "trend": "range_bound",
       "direction": "up"
     },
     {
       "symbol": "HG=F",
       "group": "COMMODITIES",
-      "price": "5.41",
-      "one_day": "3.17%",
-      "five_day": "-3.03%",
-      "trend": "downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "85.48",
-      "one_day": "2.78%",
-      "five_day": "-4.70%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "NG=F",
-      "group": "COMMODITIES",
-      "price": "3.93",
-      "one_day": "2.10%",
-      "five_day": "7.81%",
-      "trend": "strong_uptrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "3690.HK",
-      "group": "HK_MARKET",
-      "price": "67.80",
-      "one_day": "-1.67%",
-      "five_day": "0.07%",
+      "price": "5.48",
+      "one_day": "4.92%",
+      "five_day": "0.08%",
       "trend": "range_bound",
-      "direction": "down"
+      "direction": "up"
     },
     {
-      "symbol": "IWM",
-      "group": "US_EQUITY",
-      "price": "256.57",
-      "one_day": "-1.67%",
-      "five_day": "-5.15%",
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "56.34",
+      "one_day": "4.02%",
+      "five_day": "-1.32%",
       "trend": "strong_downtrend",
-      "direction": "down"
+      "direction": "up"
     },
     {
-      "symbol": "^HSI",
-      "group": "HK_MARKET",
-      "price": "21,761.81",
-      "one_day": "-1.65%",
-      "five_day": "-3.04%",
+      "symbol": "CL=F",
+      "group": "COMMODITIES",
+      "price": "80.49",
+      "one_day": "2.74%",
+      "five_day": "-1.73%",
       "trend": "strong_downtrend",
-      "direction": "down"
+      "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-17/COMMODITIES_summary.png"
+      "src": "charts/2026-12-18/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-17/CRYPTO_summary.png"
+      "src": "charts/2026-12-18/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-17/HK_MARKET_summary.png"
+      "src": "charts/2026-12-18/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-17/US_EQUITY_summary.png"
+      "src": "charts/2026-12-18/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-17.html"
+  "latest_report_href": "reports/2026-12-18.html"
 }
