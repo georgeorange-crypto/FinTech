@@ -1,19 +1,18 @@
 {
-  "latest_date": "2026-12-18",
-  "market_data_date": "2026-12-18",
-  "chart_date": "2026-12-18",
+  "latest_date": "2026-12-19",
+  "market_data_date": "2026-12-19",
+  "chart_date": "2026-12-19",
   "regime": "risk_on",
   "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
   "key_moves": [
-    "SPY 上涨 1.10%",
-    "QQQ 上涨 1.98%",
-    "VIX 下跌 -14.26%",
-    "TLT 下跌 -0.84%",
-    "DXY 下跌 -0.61%",
-    "Gold 上涨 2.15%",
-    "Oil 上涨 2.74%",
-    "BTC 上涨 2.74%",
-    "ETH 上涨 6.62%"
+    "SPY 上涨 3.30%",
+    "QQQ 上涨 4.45%",
+    "VIX 下跌 -14.67%",
+    "TLT 下跌 -1.30%",
+    "DXY 上涨 0.37%",
+    "Gold 下跌 -1.59%",
+    "BTC 上涨 3.05%",
+    "ETH 上涨 7.41%"
   ],
   "watch_points": [
     "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
@@ -21,38 +20,38 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "1.10%"
+      "value": "3.30%"
     },
     {
       "label": "QQQ",
-      "value": "1.98%"
+      "value": "4.45%"
     },
     {
       "label": "VIX",
-      "value": "-14.26%"
+      "value": "-14.67%"
     },
     {
       "label": "BTC",
-      "value": "2.74%"
+      "value": "3.05%"
     },
     {
       "label": "Gold",
-      "value": "2.15%"
+      "value": "-1.59%"
     },
     {
       "label": "Oil",
-      "value": "2.74%"
+      "value": "-0.56%"
     }
   ],
   "top_themes": [
     "fiscal_policy: EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
     "financial_stability: Small businesses are betting against their own losses. Here’s how it could pay off",
-    "crypto_market_structure: UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027"
+    "earnings: How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards"
   ],
   "news_counts": {
     "must_read": 10,
-    "policy_watch": 6,
-    "background": 15
+    "policy_watch": 9,
+    "background": 19
   },
   "focus_news": [
     {
@@ -80,37 +79,39 @@
       "assets": []
     },
     {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "event_type": "crypto_market_structure",
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "event_type": "earnings",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
+      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
       "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NVDA"
       ]
     },
     {
-      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
-      "event_type": "regulation",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "event_type": "central_bank_speech",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
       "assets": [
         "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
+        "DXY",
+        "GC=F",
+        "QQQ",
+        "SPY"
       ]
     }
   ],
@@ -140,20 +141,21 @@
       "assets": []
     },
     {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "event_type": "crypto_market_structure",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "event_type": "central_bank_speech",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
       "assets": [
         "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
+        "DXY",
+        "GC=F",
+        "QQQ",
+        "SPY"
       ]
     }
   ],
@@ -161,93 +163,93 @@
     {
       "symbol": "^VIX",
       "group": "US_MACRO_MARKET",
-      "price": "20.38",
-      "one_day": "-14.26%",
-      "five_day": "-22.30%",
+      "price": "17.39",
+      "one_day": "-14.67%",
+      "five_day": "-25.20%",
       "trend": "range_bound",
-      "direction": "down"
-    },
-    {
-      "symbol": "NG=F",
-      "group": "COMMODITIES",
-      "price": "3.63",
-      "one_day": "-6.83%",
-      "five_day": "-8.63%",
-      "trend": "uptrend",
       "direction": "down"
     },
     {
       "symbol": "ETH",
       "group": "CRYPTO",
-      "price": "1,449.18",
-      "one_day": "6.62%",
-      "five_day": "-0.61%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "RIPPLE",
-      "group": "CRYPTO",
-      "price": "0.77",
-      "one_day": "5.26%",
-      "five_day": "-0.77%",
-      "trend": "strong_downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "SI=F",
-      "group": "COMMODITIES",
-      "price": "43.47",
-      "one_day": "5.05%",
-      "five_day": "-0.99%",
-      "trend": "range_bound",
-      "direction": "up"
-    },
-    {
-      "symbol": "HG=F",
-      "group": "COMMODITIES",
-      "price": "5.48",
-      "one_day": "4.92%",
-      "five_day": "0.08%",
+      "price": "1,541.86",
+      "one_day": "7.41%",
+      "five_day": "4.95%",
       "trend": "range_bound",
       "direction": "up"
     },
     {
       "symbol": "SOLANA",
       "group": "CRYPTO",
-      "price": "56.34",
-      "one_day": "4.02%",
-      "five_day": "-1.32%",
-      "trend": "strong_downtrend",
+      "price": "59.03",
+      "one_day": "5.38%",
+      "five_day": "2.79%",
+      "trend": "downtrend",
       "direction": "up"
     },
     {
-      "symbol": "CL=F",
-      "group": "COMMODITIES",
-      "price": "80.49",
-      "one_day": "2.74%",
-      "five_day": "-1.73%",
-      "trend": "strong_downtrend",
+      "symbol": "QQQ",
+      "group": "US_EQUITY",
+      "price": "667.39",
+      "one_day": "4.45%",
+      "five_day": "5.50%",
+      "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "SPY",
+      "group": "US_EQUITY",
+      "price": "719.14",
+      "one_day": "3.30%",
+      "five_day": "2.22%",
+      "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "VTI",
+      "group": "US_EQUITY",
+      "price": "354.71",
+      "one_day": "3.17%",
+      "five_day": "2.08%",
+      "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "BTC",
+      "group": "CRYPTO",
+      "price": "46,140.30",
+      "one_day": "3.05%",
+      "five_day": "-3.02%",
+      "trend": "downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "BINANCECOIN",
+      "group": "CRYPTO",
+      "price": "447.29",
+      "one_day": "2.82%",
+      "five_day": "-0.41%",
+      "trend": "downtrend",
       "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-18/COMMODITIES_summary.png"
+      "src": "charts/2026-12-19/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-18/CRYPTO_summary.png"
+      "src": "charts/2026-12-19/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-18/HK_MARKET_summary.png"
+      "src": "charts/2026-12-19/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-18/US_EQUITY_summary.png"
+      "src": "charts/2026-12-19/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-18.html"
+  "latest_report_href": "reports/2026-12-19.html"
 }
