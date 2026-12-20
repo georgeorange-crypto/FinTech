@@ -1,18 +1,16 @@
 {
-  "latest_date": "2026-12-19",
-  "market_data_date": "2026-12-19",
-  "chart_date": "2026-12-19",
+  "latest_date": "2026-12-20",
+  "market_data_date": "2026-12-20",
+  "chart_date": "2026-12-20",
   "regime": "risk_on",
   "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
   "key_moves": [
-    "SPY 上涨 3.30%",
-    "QQQ 上涨 4.45%",
+    "SPY 上涨 1.15%",
+    "QQQ 上涨 1.57%",
     "VIX 下跌 -14.67%",
-    "TLT 下跌 -1.30%",
-    "DXY 上涨 0.37%",
-    "Gold 下跌 -1.59%",
-    "BTC 上涨 3.05%",
-    "ETH 上涨 7.41%"
+    "Gold 下跌 -1.52%",
+    "BTC 上涨 2.52%",
+    "ETH 上涨 2.94%"
   ],
   "watch_points": [
     "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
@@ -20,11 +18,11 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "3.30%"
+      "value": "1.15%"
     },
     {
       "label": "QQQ",
-      "value": "4.45%"
+      "value": "1.57%"
     },
     {
       "label": "VIX",
@@ -32,70 +30,28 @@
     },
     {
       "label": "BTC",
-      "value": "3.05%"
+      "value": "2.52%"
     },
     {
       "label": "Gold",
-      "value": "-1.59%"
+      "value": "-1.52%"
     },
     {
       "label": "Oil",
-      "value": "-0.56%"
+      "value": "-0.32%"
     }
   ],
   "top_themes": [
-    "fiscal_policy: EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-    "financial_stability: Small businesses are betting against their own losses. Here’s how it could pay off",
-    "earnings: How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards"
+    "central_bank_speech: New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "regulation: SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+    "regulation: SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings"
   ],
   "news_counts": {
-    "must_read": 10,
-    "policy_watch": 9,
-    "background": 19
+    "must_read": 6,
+    "policy_watch": 4,
+    "background": 11
   },
   "focus_news": [
-    {
-      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "event_type": "financial_stability",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "event_type": "earnings",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
-      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
-      "assets": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ]
-    },
     {
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "source": "CNBC Economy",
@@ -113,34 +69,56 @@
         "QQQ",
         "SPY"
       ]
+    },
+    {
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "event_type": "central_bank_speech",
+      "importance_tier": 2,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     }
   ],
   "policy_news": [
     {
-      "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-      "event_type": "fiscal_policy",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "event_type": "financial_stability",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "source": "CNBC Economy",
       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
@@ -156,6 +134,40 @@
         "GC=F",
         "QQQ",
         "SPY"
+      ]
+    },
+    {
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
       ]
     }
   ],
@@ -170,86 +182,86 @@
       "direction": "down"
     },
     {
-      "symbol": "ETH",
-      "group": "CRYPTO",
-      "price": "1,541.86",
-      "one_day": "7.41%",
-      "five_day": "4.95%",
-      "trend": "range_bound",
-      "direction": "up"
-    },
-    {
       "symbol": "SOLANA",
       "group": "CRYPTO",
-      "price": "59.03",
-      "one_day": "5.38%",
-      "five_day": "2.79%",
+      "price": "60.02",
+      "one_day": "4.05%",
+      "five_day": "7.47%",
       "trend": "downtrend",
       "direction": "up"
     },
     {
-      "symbol": "QQQ",
-      "group": "US_EQUITY",
-      "price": "667.39",
-      "one_day": "4.45%",
-      "five_day": "5.50%",
-      "trend": "range_bound",
-      "direction": "up"
-    },
-    {
-      "symbol": "SPY",
-      "group": "US_EQUITY",
-      "price": "719.14",
-      "one_day": "3.30%",
-      "five_day": "2.22%",
-      "trend": "range_bound",
-      "direction": "up"
-    },
-    {
-      "symbol": "VTI",
-      "group": "US_EQUITY",
-      "price": "354.71",
-      "one_day": "3.17%",
-      "five_day": "2.08%",
+      "symbol": "ETH",
+      "group": "CRYPTO",
+      "price": "1,559.34",
+      "one_day": "2.94%",
+      "five_day": "12.70%",
       "trend": "range_bound",
       "direction": "up"
     },
     {
       "symbol": "BTC",
       "group": "CRYPTO",
-      "price": "46,140.30",
-      "one_day": "3.05%",
-      "five_day": "-3.02%",
+      "price": "46,869.21",
+      "one_day": "2.52%",
+      "five_day": "2.54%",
+      "trend": "downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "RIPPLE",
+      "group": "CRYPTO",
+      "price": "0.79",
+      "one_day": "2.52%",
+      "five_day": "5.91%",
       "trend": "downtrend",
       "direction": "up"
     },
     {
       "symbol": "BINANCECOIN",
       "group": "CRYPTO",
-      "price": "447.29",
-      "one_day": "2.82%",
-      "five_day": "-0.41%",
+      "price": "452.51",
+      "one_day": "2.23%",
+      "five_day": "4.05%",
       "trend": "downtrend",
       "direction": "up"
+    },
+    {
+      "symbol": "QQQ",
+      "group": "US_EQUITY",
+      "price": "677.90",
+      "one_day": "1.57%",
+      "five_day": "5.83%",
+      "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "GC=F",
+      "group": "COMMODITIES",
+      "price": "3,677.90",
+      "one_day": "-1.52%",
+      "five_day": "-1.76%",
+      "trend": "downtrend",
+      "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-19/COMMODITIES_summary.png"
+      "src": "charts/2026-12-20/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-19/CRYPTO_summary.png"
+      "src": "charts/2026-12-20/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-19/HK_MARKET_summary.png"
+      "src": "charts/2026-12-20/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-19/US_EQUITY_summary.png"
+      "src": "charts/2026-12-20/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-19.html"
+  "latest_report_href": "reports/2026-12-20.html"
 }
