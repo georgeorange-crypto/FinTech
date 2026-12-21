@@ -1,16 +1,16 @@
 {
-  "latest_date": "2026-12-20",
-  "market_data_date": "2026-12-20",
-  "chart_date": "2026-12-20",
+  "latest_date": "2026-12-21",
+  "market_data_date": "2026-12-21",
+  "chart_date": "2026-12-21",
   "regime": "risk_on",
   "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
   "key_moves": [
     "SPY 上涨 1.15%",
     "QQQ 上涨 1.57%",
     "VIX 下跌 -14.67%",
-    "Gold 下跌 -1.52%",
-    "BTC 上涨 2.52%",
-    "ETH 上涨 2.94%"
+    "Gold 上涨 0.66%",
+    "BTC 下跌 -2.16%",
+    "ETH 下跌 -2.44%"
   ],
   "watch_points": [
     "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
@@ -30,50 +30,30 @@
     },
     {
       "label": "BTC",
-      "value": "2.52%"
+      "value": "-2.16%"
     },
     {
       "label": "Gold",
-      "value": "-1.52%"
+      "value": "0.66%"
     },
     {
       "label": "Oil",
-      "value": "-0.32%"
+      "value": "-0.33%"
     }
   ],
   "top_themes": [
-    "central_bank_speech: New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "regulation: SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-    "regulation: SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings"
+    "regulation: U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules"
   ],
   "news_counts": {
-    "must_read": 6,
-    "policy_watch": 4,
-    "background": 11
+    "must_read": 3,
+    "policy_watch": 1,
+    "background": 6
   },
   "focus_news": [
     {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "event_type": "central_bank_speech",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
-      "assets": [
-        "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
-      ]
-    },
-    {
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
       "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
@@ -88,75 +68,35 @@
       ]
     },
     {
-      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    },
-    {
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-      "event_type": "central_bank_speech",
-      "importance_tier": 2,
+      "title": "Statistics on Securities Financing Transactions in Japan",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "event_type": "other",
+      "importance_tier": 3,
       "impact_strength": "low",
       "impact_direction": "unknown",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "market_impact": "更偏背景信息，短期市场影响可能有限。",
+      "assets": []
+    },
+    {
+      "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+      "event_type": "other",
+      "importance_tier": 3,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "market_impact": "更偏背景信息，短期市场影响可能有限。",
       "assets": []
     }
   ],
   "policy_news": [
     {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "source": "CNBC Economy",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "event_type": "central_bank_speech",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
-      "assets": [
-        "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
-      ]
-    },
-    {
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "event_type": "regulation",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    },
-    {
-      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-      "source": "SEC Press Releases",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
       "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
@@ -182,86 +122,86 @@
       "direction": "down"
     },
     {
-      "symbol": "SOLANA",
+      "symbol": "RIPPLE",
       "group": "CRYPTO",
-      "price": "60.02",
-      "one_day": "4.05%",
-      "five_day": "7.47%",
+      "price": "0.77",
+      "one_day": "-2.80%",
+      "five_day": "4.05%",
       "trend": "downtrend",
-      "direction": "up"
+      "direction": "down"
     },
     {
       "symbol": "ETH",
       "group": "CRYPTO",
-      "price": "1,559.34",
-      "one_day": "2.94%",
-      "five_day": "12.70%",
+      "price": "1,525.06",
+      "one_day": "-2.44%",
+      "five_day": "10.57%",
       "trend": "range_bound",
-      "direction": "up"
+      "direction": "down"
+    },
+    {
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "58.82",
+      "one_day": "-2.38%",
+      "five_day": "7.26%",
+      "trend": "strong_downtrend",
+      "direction": "down"
     },
     {
       "symbol": "BTC",
       "group": "CRYPTO",
-      "price": "46,869.21",
-      "one_day": "2.52%",
-      "five_day": "2.54%",
+      "price": "46,027.94",
+      "one_day": "-2.16%",
+      "five_day": "4.01%",
       "trend": "downtrend",
-      "direction": "up"
+      "direction": "down"
     },
     {
-      "symbol": "RIPPLE",
-      "group": "CRYPTO",
-      "price": "0.79",
-      "one_day": "2.52%",
-      "five_day": "5.91%",
-      "trend": "downtrend",
-      "direction": "up"
+      "symbol": "BZ=F",
+      "group": "COMMODITIES",
+      "price": "88.12",
+      "one_day": "-2.11%",
+      "five_day": "3.94%",
+      "trend": "strong_downtrend",
+      "direction": "down"
     },
     {
-      "symbol": "BINANCECOIN",
-      "group": "CRYPTO",
-      "price": "452.51",
-      "one_day": "2.23%",
-      "five_day": "4.05%",
-      "trend": "downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "QQQ",
-      "group": "US_EQUITY",
-      "price": "677.90",
-      "one_day": "1.57%",
-      "five_day": "5.83%",
+      "symbol": "SI=F",
+      "group": "COMMODITIES",
+      "price": "43.65",
+      "one_day": "2.10%",
+      "five_day": "4.59%",
       "trend": "range_bound",
       "direction": "up"
     },
     {
-      "symbol": "GC=F",
+      "symbol": "HG=F",
       "group": "COMMODITIES",
-      "price": "3,677.90",
-      "one_day": "-1.52%",
-      "five_day": "-1.76%",
-      "trend": "downtrend",
-      "direction": "down"
+      "price": "5.50",
+      "one_day": "2.10%",
+      "five_day": "4.99%",
+      "trend": "range_bound",
+      "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-20/COMMODITIES_summary.png"
+      "src": "charts/2026-12-21/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-20/CRYPTO_summary.png"
+      "src": "charts/2026-12-21/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-20/HK_MARKET_summary.png"
+      "src": "charts/2026-12-21/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-20/US_EQUITY_summary.png"
+      "src": "charts/2026-12-21/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-20.html"
+  "latest_report_href": "reports/2026-12-21.html"
 }
