@@ -1,32 +1,31 @@
 {
-  "latest_date": "2026-12-21",
-  "market_data_date": "2026-12-21",
-  "chart_date": "2026-12-21",
-  "regime": "risk_on",
-  "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
+  "latest_date": "2026-12-22",
+  "market_data_date": "2026-12-22",
+  "chart_date": "2026-12-22",
+  "regime": "unknown",
+  "regime_summary": "市场信号不足，暂不判断明确状态。",
   "key_moves": [
-    "SPY 上涨 1.15%",
-    "QQQ 上涨 1.57%",
-    "VIX 下跌 -14.67%",
-    "Gold 上涨 0.66%",
+    "SPY 上涨 0.56%",
+    "TLT 下跌 -0.45%",
+    "Gold 下跌 -1.33%",
     "BTC 下跌 -2.16%",
-    "ETH 下跌 -2.44%"
+    "ETH 下跌 -2.58%"
   ],
   "watch_points": [
-    "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
+    "关注后续数据是否确认当前跨资产信号。"
   ],
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "1.15%"
+      "value": "0.56%"
     },
     {
       "label": "QQQ",
-      "value": "1.57%"
+      "value": "0.01%"
     },
     {
       "label": "VIX",
-      "value": "-14.67%"
+      "value": "-2.24%"
     },
     {
       "label": "BTC",
@@ -34,26 +33,64 @@
     },
     {
       "label": "Gold",
-      "value": "0.66%"
+      "value": "-1.33%"
     },
     {
       "label": "Oil",
-      "value": "-0.33%"
+      "value": "0.44%"
     }
   ],
   "top_themes": [
-    "regulation: U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules"
+    "financial_stability: Small businesses are betting against their own losses. Here’s how it could pay off",
+    "geopolitical_risk: Ethereum plans to suspend security penalty over quantum attack concerns",
+    "fiscal_policy: (Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria"
   ],
   "news_counts": {
-    "must_read": 3,
-    "policy_watch": 1,
-    "background": 6
+    "must_read": 9,
+    "policy_watch": 5,
+    "background": 12
   },
   "focus_news": [
     {
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "event_type": "financial_stability",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "event_type": "geopolitical_risk",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "地缘风险可能推升避险需求、能源价格和市场波动率。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
       "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
@@ -66,37 +103,37 @@
         "ETH",
         "crypto market"
       ]
-    },
-    {
-      "title": "Statistics on Securities Financing Transactions in Japan",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
-      "event_type": "other",
-      "importance_tier": 3,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
-      "market_impact": "更偏背景信息，短期市场影响可能有限。",
-      "assets": []
-    },
-    {
-      "title": "Adam Back tweet about Satoshi moving his bitcoin sparks Sunday speculations",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-      "event_type": "other",
-      "importance_tier": 3,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
-      "market_impact": "更偏背景信息，短期市场影响可能有限。",
-      "assets": []
     }
   ],
   "policy_news": [
     {
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "event_type": "financial_stability",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "金融稳定信号可能放大跨资产波动，并影响央行反应函数。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "event_type": "fiscal_policy",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "财政和贸易政策会影响增长、通胀、企业利润和跨境资本流。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "source": "SEC Press Releases",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
       "event_type": "regulation",
       "importance_tier": 2,
       "impact_strength": "high",
@@ -113,95 +150,95 @@
   ],
   "asset_movers": [
     {
-      "symbol": "^VIX",
-      "group": "US_MACRO_MARKET",
-      "price": "17.39",
-      "one_day": "-14.67%",
-      "five_day": "-25.20%",
-      "trend": "range_bound",
+      "symbol": "RIPPLE",
+      "group": "CRYPTO",
+      "price": "0.75",
+      "one_day": "-3.17%",
+      "five_day": "2.80%",
+      "trend": "strong_downtrend",
       "direction": "down"
     },
     {
-      "symbol": "RIPPLE",
+      "symbol": "SOLANA",
       "group": "CRYPTO",
-      "price": "0.77",
-      "one_day": "-2.80%",
-      "five_day": "4.05%",
+      "price": "57.81",
+      "one_day": "-2.79%",
+      "five_day": "6.73%",
       "trend": "downtrend",
       "direction": "down"
     },
     {
       "symbol": "ETH",
       "group": "CRYPTO",
-      "price": "1,525.06",
-      "one_day": "-2.44%",
-      "five_day": "10.57%",
+      "price": "1,500.97",
+      "one_day": "-2.58%",
+      "five_day": "10.43%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
-      "symbol": "SOLANA",
-      "group": "CRYPTO",
-      "price": "58.82",
-      "one_day": "-2.38%",
-      "five_day": "7.26%",
-      "trend": "strong_downtrend",
+      "symbol": "^VIX",
+      "group": "US_MACRO_MARKET",
+      "price": "17.00",
+      "one_day": "-2.24%",
+      "five_day": "-30.92%",
+      "trend": "range_bound",
       "direction": "down"
     },
     {
       "symbol": "BTC",
       "group": "CRYPTO",
-      "price": "46,027.94",
+      "price": "45,414.06",
       "one_day": "-2.16%",
-      "five_day": "4.01%",
-      "trend": "downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "88.12",
-      "one_day": "-2.11%",
-      "five_day": "3.94%",
+      "five_day": "3.22%",
       "trend": "strong_downtrend",
       "direction": "down"
-    },
-    {
-      "symbol": "SI=F",
-      "group": "COMMODITIES",
-      "price": "43.65",
-      "one_day": "2.10%",
-      "five_day": "4.59%",
-      "trend": "range_bound",
-      "direction": "up"
     },
     {
       "symbol": "HG=F",
       "group": "COMMODITIES",
       "price": "5.50",
-      "one_day": "2.10%",
-      "five_day": "4.99%",
+      "one_day": "2.11%",
+      "five_day": "5.00%",
       "trend": "range_bound",
       "direction": "up"
+    },
+    {
+      "symbol": "9988.HK",
+      "group": "HK_MARKET",
+      "price": "82.85",
+      "one_day": "-1.89%",
+      "five_day": "-1.07%",
+      "trend": "downtrend",
+      "direction": "down"
+    },
+    {
+      "symbol": "NG=F",
+      "group": "COMMODITIES",
+      "price": "3.51",
+      "one_day": "-1.62%",
+      "five_day": "-10.81%",
+      "trend": "range_bound",
+      "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-21/COMMODITIES_summary.png"
+      "src": "charts/2026-12-22/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-21/CRYPTO_summary.png"
+      "src": "charts/2026-12-22/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-21/HK_MARKET_summary.png"
+      "src": "charts/2026-12-22/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-21/US_EQUITY_summary.png"
+      "src": "charts/2026-12-22/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-21.html"
+  "latest_report_href": "reports/2026-12-22.html"
 }
