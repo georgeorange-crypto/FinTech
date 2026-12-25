@@ -1,88 +1,66 @@
 {
-  "latest_date": "2026-12-24",
-  "market_data_date": "2026-12-24",
-  "chart_date": "2026-12-24",
-  "regime": "unknown",
-  "regime_summary": "市场信号不足，暂不判断明确状态。",
+  "latest_date": "2026-12-25",
+  "market_data_date": "2026-12-25",
+  "chart_date": "2026-12-25",
+  "regime": "risk_on",
+  "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
   "key_moves": [
-    "QQQ 下跌 -1.30%",
-    "VIX 下跌 -9.63%",
-    "Gold 上涨 0.88%",
-    "Oil 下跌 -3.63%"
+    "SPY 上涨 0.79%",
+    "QQQ 上涨 1.21%",
+    "VIX 下跌 -5.48%",
+    "Gold 上涨 0.78%",
+    "BTC 上涨 5.42%",
+    "ETH 上涨 2.98%"
   ],
   "watch_points": [
-    "关注后续数据是否确认当前跨资产信号。"
+    "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
   ],
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "-0.38%"
+      "value": "0.79%"
     },
     {
       "label": "QQQ",
-      "value": "-1.30%"
+      "value": "1.21%"
     },
     {
       "label": "VIX",
-      "value": "-9.63%"
+      "value": "-5.48%"
     },
     {
       "label": "BTC",
-      "value": "-1.80%"
+      "value": "5.42%"
     },
     {
       "label": "Gold",
-      "value": "0.88%"
+      "value": "0.78%"
     },
     {
       "label": "Oil",
-      "value": "-3.63%"
+      "value": "-0.44%"
     }
   ],
   "top_themes": [
-    "macro_data: Indicators for Core CPI",
-    "crypto_market_structure: VanEck targets fintechs, stablecoin firms with new tokenized money market fund"
+    "central_bank_speech: Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)"
   ],
   "news_counts": {
-    "must_read": 4,
+    "must_read": 3,
     "policy_watch": 1,
-    "background": 14
+    "background": 16
   },
   "focus_news": [
     {
-      "title": "Indicators for Core CPI",
+      "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
       "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-      "event_type": "macro_data",
-      "importance_tier": 1,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "这类宏观数据会直接改变市场对通胀、增长和政策路径的预期。",
-      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
-      "assets": [
-        "BTC",
-        "DXY",
-        "GC=F",
-        "QQQ",
-        "SPY"
-      ]
-    },
-    {
-      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "event_type": "crypto_market_structure",
+      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "event_type": "central_bank_speech",
       "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     },
     {
       "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
@@ -103,9 +81,9 @@
       ]
     },
     {
-      "title": "Services Producer Price Index (Nov.)",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
       "event_type": "other",
       "importance_tier": 3,
       "impact_strength": "low",
@@ -117,114 +95,109 @@
   ],
   "policy_news": [
     {
-      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "event_type": "crypto_market_structure",
+      "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+      "source": "Bank of Japan Announcements",
+      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "event_type": "central_bank_speech",
       "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
     }
   ],
   "asset_movers": [
     {
       "symbol": "NG=F",
       "group": "COMMODITIES",
-      "price": "3.15",
-      "one_day": "-11.87%",
-      "five_day": "-19.07%",
+      "price": "3.12",
+      "one_day": "-11.80%",
+      "five_day": "-13.36%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
       "symbol": "^VIX",
       "group": "US_MACRO_MARKET",
-      "price": "15.68",
-      "one_day": "-9.63%",
-      "five_day": "-34.03%",
+      "price": "14.82",
+      "one_day": "-5.48%",
+      "five_day": "-27.28%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "88.36",
-      "one_day": "-5.90%",
-      "five_day": "2.53%",
-      "trend": "downtrend",
-      "direction": "down"
+      "symbol": "BTC",
+      "group": "CRYPTO",
+      "price": "49,552.89",
+      "one_day": "5.42%",
+      "five_day": "5.34%",
+      "trend": "range_bound",
+      "direction": "up"
     },
     {
-      "symbol": "CL=F",
-      "group": "COMMODITIES",
-      "price": "81.28",
-      "one_day": "-3.63%",
-      "five_day": "3.75%",
-      "trend": "downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "SI=F",
-      "group": "COMMODITIES",
-      "price": "42.19",
-      "one_day": "2.97%",
-      "five_day": "1.97%",
-      "trend": "downtrend",
+      "symbol": "RIPPLE",
+      "group": "CRYPTO",
+      "price": "0.82",
+      "one_day": "5.35%",
+      "five_day": "2.87%",
+      "trend": "range_bound",
       "direction": "up"
     },
     {
       "symbol": "SOLANA",
       "group": "CRYPTO",
-      "price": "59.14",
-      "one_day": "-2.04%",
-      "five_day": "2.53%",
-      "trend": "range_bound",
-      "direction": "down"
-    },
-    {
-      "symbol": "HG=F",
-      "group": "COMMODITIES",
-      "price": "5.50",
-      "one_day": "2.03%",
-      "five_day": "5.28%",
+      "price": "61.52",
+      "one_day": "4.01%",
+      "five_day": "2.09%",
       "trend": "range_bound",
       "direction": "up"
     },
     {
-      "symbol": "BTC",
+      "symbol": "SI=F",
+      "group": "COMMODITIES",
+      "price": "42.75",
+      "one_day": "3.12%",
+      "five_day": "-1.31%",
+      "trend": "downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "ETH",
       "group": "CRYPTO",
-      "price": "47,156.34",
-      "one_day": "-1.80%",
-      "five_day": "3.15%",
+      "price": "1,569.76",
+      "one_day": "2.98%",
+      "five_day": "0.42%",
       "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "BZ=F",
+      "group": "COMMODITIES",
+      "price": "88.22",
+      "one_day": "-2.68%",
+      "five_day": "-1.61%",
+      "trend": "strong_downtrend",
       "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-24/COMMODITIES_summary.png"
+      "src": "charts/2026-12-25/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-24/CRYPTO_summary.png"
+      "src": "charts/2026-12-25/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-24/HK_MARKET_summary.png"
+      "src": "charts/2026-12-25/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-24/US_EQUITY_summary.png"
+      "src": "charts/2026-12-25/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-24.html"
+  "latest_report_href": "reports/2026-12-25.html"
 }
