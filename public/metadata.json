@@ -1,57 +1,86 @@
 {
-  "latest_date": "2026-12-28",
-  "market_data_date": "2026-12-28",
-  "chart_date": "2026-12-28",
-  "regime": "risk_on",
-  "regime_summary": "股指上涨、波动率或美元回落，市场更接近风险偏好改善。",
+  "latest_date": "2026-12-29",
+  "market_data_date": "2026-12-29",
+  "chart_date": "2026-12-29",
+  "regime": "unknown",
+  "regime_summary": "市场信号不足，暂不判断明确状态。",
   "key_moves": [
-    "SPY 上涨 0.79%",
-    "QQQ 上涨 0.53%",
-    "VIX 下跌 -5.48%"
+    "VIX 上涨 4.12%",
+    "DXY 上涨 0.38%",
+    "Gold 下跌 -0.64%"
   ],
   "watch_points": [
-    "确认风险偏好是否扩散到小盘股、信用利差和周期品。"
+    "关注后续数据是否确认当前跨资产信号。"
   ],
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "0.79%"
+      "value": "-0.22%"
     },
     {
       "label": "QQQ",
-      "value": "0.53%"
+      "value": "-0.32%"
     },
     {
       "label": "VIX",
-      "value": "-5.48%"
+      "value": "4.12%"
     },
     {
       "label": "BTC",
-      "value": "-1.01%"
+      "value": "-0.19%"
     },
     {
       "label": "Gold",
-      "value": "-0.48%"
+      "value": "-0.64%"
     },
     {
       "label": "Oil",
-      "value": "-0.44%"
+      "value": "-0.05%"
     }
   ],
   "top_themes": [
-    "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-    "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?"
+    "regulation: Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+    "central_bank_speech: Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
   ],
   "news_counts": {
-    "must_read": 2,
-    "policy_watch": 0,
-    "background": 7
+    "must_read": 4,
+    "policy_watch": 2,
+    "background": 9
   },
   "focus_news": [
     {
-      "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "event_type": "central_bank_speech",
+      "importance_tier": 2,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
       "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
       "event_type": "other",
       "importance_tier": 3,
       "impact_strength": "low",
@@ -61,9 +90,9 @@
       "assets": []
     },
     {
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
       "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "event_type": "other",
       "importance_tier": 3,
       "impact_strength": "low",
@@ -73,98 +102,128 @@
       "assets": []
     }
   ],
-  "policy_news": [],
+  "policy_news": [
+    {
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "event_type": "regulation",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
+      "assets": [
+        "BTC",
+        "COIN",
+        "ETH",
+        "crypto market"
+      ]
+    },
+    {
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "event_type": "central_bank_speech",
+      "importance_tier": 2,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "央行官员表态可能影响市场对下一次会议的定价。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    }
+  ],
   "asset_movers": [
     {
       "symbol": "NG=F",
       "group": "COMMODITIES",
-      "price": "2.98",
-      "one_day": "-13.53%",
-      "five_day": "-16.61%",
+      "price": "2.74",
+      "one_day": "-20.33%",
+      "five_day": "-23.16%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
       "symbol": "^VIX",
       "group": "US_MACRO_MARKET",
-      "price": "14.82",
-      "one_day": "-5.48%",
-      "five_day": "-27.28%",
-      "trend": "range_bound",
-      "direction": "down"
-    },
-    {
-      "symbol": "1810.HK",
-      "group": "HK_MARKET",
-      "price": "24.34",
-      "one_day": "-3.49%",
-      "five_day": "0.50%",
-      "trend": "downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "87.71",
-      "one_day": "-3.40%",
-      "five_day": "-2.57%",
-      "trend": "downtrend",
-      "direction": "down"
+      "price": "15.43",
+      "one_day": "4.12%",
+      "five_day": "-11.27%",
+      "trend": "strong_downtrend",
+      "direction": "up"
     },
     {
       "symbol": "RIPPLE",
       "group": "CRYPTO",
-      "price": "0.78",
-      "one_day": "-2.59%",
-      "five_day": "0.54%",
-      "trend": "range_bound",
+      "price": "0.77",
+      "one_day": "-2.27%",
+      "five_day": "-0.44%",
+      "trend": "downtrend",
       "direction": "down"
     },
     {
       "symbol": "1211.HK",
       "group": "HK_MARKET",
-      "price": "55.95",
-      "one_day": "-1.84%",
-      "five_day": "1.82%",
+      "price": "56.10",
+      "one_day": "2.00%",
+      "five_day": "-0.36%",
+      "trend": "downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "BZ=F",
+      "group": "COMMODITIES",
+      "price": "89.04",
+      "one_day": "-1.94%",
+      "five_day": "-1.09%",
       "trend": "downtrend",
       "direction": "down"
     },
     {
-      "symbol": "3690.HK",
+      "symbol": "1810.HK",
       "group": "HK_MARKET",
-      "price": "70.20",
-      "one_day": "-1.68%",
-      "five_day": "4.23%",
-      "trend": "range_bound",
-      "direction": "down"
+      "price": "24.26",
+      "one_day": "1.34%",
+      "five_day": "-1.78%",
+      "trend": "strong_downtrend",
+      "direction": "up"
     },
     {
       "symbol": "9988.HK",
       "group": "HK_MARKET",
-      "price": "82.45",
-      "one_day": "-1.43%",
-      "five_day": "1.23%",
-      "trend": "downtrend",
-      "direction": "down"
+      "price": "82.15",
+      "one_day": "1.17%",
+      "five_day": "-2.72%",
+      "trend": "strong_downtrend",
+      "direction": "up"
+    },
+    {
+      "symbol": "^HSI",
+      "group": "HK_MARKET",
+      "price": "22,621.08",
+      "one_day": "1.06%",
+      "five_day": "1.83%",
+      "trend": "range_bound",
+      "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-28/COMMODITIES_summary.png"
+      "src": "charts/2026-12-29/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-28/CRYPTO_summary.png"
+      "src": "charts/2026-12-29/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-28/HK_MARKET_summary.png"
+      "src": "charts/2026-12-29/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-28/US_EQUITY_summary.png"
+      "src": "charts/2026-12-29/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-28.html"
+  "latest_report_href": "reports/2026-12-29.html"
 }
