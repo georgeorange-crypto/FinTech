@@ -1,13 +1,16 @@
 {
-  "latest_date": "2026-12-30",
-  "market_data_date": "2026-12-30",
-  "chart_date": "2026-12-30",
-  "regime": "unknown",
-  "regime_summary": "市场信号不足，暂不判断明确状态。",
+  "latest_date": "2026-12-31",
+  "market_data_date": "2026-12-31",
+  "chart_date": "2026-12-31",
+  "regime": "mixed",
+  "regime_summary": "市场信号不足，暂不判断明确状态。 但存在信号冲突，需要降低单一叙事置信度。",
   "key_moves": [
-    "DXY 上涨 0.35%",
-    "Gold 下跌 -1.19%",
-    "Oil 下跌 -2.09%"
+    "QQQ 下跌 -0.58%",
+    "VIX 上涨 8.17%",
+    "Gold 下跌 -1.20%",
+    "Oil 下跌 -1.51%",
+    "BTC 上涨 5.59%",
+    "ETH 上涨 6.69%"
   ],
   "watch_points": [
     "关注后续数据是否确认当前跨资产信号。"
@@ -15,60 +18,60 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "-0.22%"
+      "value": "-0.31%"
     },
     {
       "label": "QQQ",
-      "value": "-0.32%"
+      "value": "-0.58%"
     },
     {
       "label": "VIX",
-      "value": "0.78%"
+      "value": "8.17%"
     },
     {
       "label": "BTC",
-      "value": "-1.51%"
+      "value": "5.59%"
     },
     {
       "label": "Gold",
-      "value": "-1.19%"
+      "value": "-1.20%"
     },
     {
       "label": "Oil",
-      "value": "-2.09%"
+      "value": "-1.51%"
     }
   ],
   "top_themes": [
-    "macro_data: Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-    "regulation: Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal"
+    "central_bank_decision: FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+    "crypto_market_structure: New York says new stablecoin regime meets GENIUS Act standards"
   ],
   "news_counts": {
     "must_read": 4,
-    "policy_watch": 1,
+    "policy_watch": 2,
     "background": 12
   },
   "focus_news": [
     {
-      "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-      "event_type": "macro_data",
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+      "event_type": "central_bank_decision",
       "importance_tier": 1,
       "impact_strength": "low",
       "impact_direction": "unknown",
-      "reason": "这类宏观数据会直接改变市场对通胀、增长和政策路径的预期。",
+      "reason": "央行决策会重定价利率、汇率、久期资产和风险资产。",
       "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
       "assets": []
     },
     {
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-      "event_type": "regulation",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "event_type": "crypto_market_structure",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
       "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
@@ -78,21 +81,27 @@
       ]
     },
     {
-      "title": "Payment and Settlement Statistics (Nov.)",
-      "source": "Bank of Japan Announcements",
-      "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
       "event_type": "other",
       "importance_tier": 3,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
+      "impact_strength": "high",
+      "impact_direction": "mixed",
       "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
-      "market_impact": "更偏背景信息，短期市场影响可能有限。",
-      "assets": []
+      "market_impact": "主要影响 DXY，方向为 positive，强度 high；通胀压力可能推高政策利率预期并支撑美元。",
+      "assets": [
+        "BTC",
+        "DXY",
+        "GC=F",
+        "QQQ",
+        "SPY"
+      ]
     },
     {
-      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "source": "Federal Reserve Press Releases",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "event_type": "other",
       "importance_tier": 3,
       "impact_strength": "low",
@@ -104,14 +113,26 @@
   ],
   "policy_news": [
     {
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-      "event_type": "regulation",
+      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+      "event_type": "central_bank_decision",
+      "importance_tier": 1,
+      "impact_strength": "low",
+      "impact_direction": "unknown",
+      "reason": "央行决策会重定价利率、汇率、久期资产和风险资产。",
+      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "assets": []
+    },
+    {
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "event_type": "crypto_market_structure",
       "importance_tier": 2,
       "impact_strength": "high",
       "impact_direction": "mixed",
-      "reason": "监管变化会改变行业盈利预期和资产风险溢价。",
+      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
       "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
       "assets": [
         "BTC",
@@ -125,93 +146,93 @@
     {
       "symbol": "NG=F",
       "group": "COMMODITIES",
-      "price": "2.80",
-      "one_day": "-6.43%",
-      "five_day": "-20.12%",
+      "price": "2.78",
+      "one_day": "-9.77%",
+      "five_day": "-22.35%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
-      "symbol": "BZ=F",
-      "group": "COMMODITIES",
-      "price": "86.31",
-      "one_day": "-4.26%",
-      "five_day": "-4.75%",
+      "symbol": "^VIX",
+      "group": "US_MACRO_MARKET",
+      "price": "16.82",
+      "one_day": "8.17%",
+      "five_day": "-3.05%",
       "trend": "strong_downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "1211.HK",
-      "group": "HK_MARKET",
-      "price": "57.70",
-      "one_day": "3.59%",
-      "five_day": "2.76%",
-      "trend": "range_bound",
       "direction": "up"
-    },
-    {
-      "symbol": "RIPPLE",
-      "group": "CRYPTO",
-      "price": "0.75",
-      "one_day": "-2.79%",
-      "five_day": "-7.39%",
-      "trend": "downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "CL=F",
-      "group": "COMMODITIES",
-      "price": "78.22",
-      "one_day": "-2.09%",
-      "five_day": "-4.54%",
-      "trend": "strong_downtrend",
-      "direction": "down"
     },
     {
       "symbol": "ETH",
       "group": "CRYPTO",
-      "price": "1,543.52",
-      "one_day": "-1.90%",
-      "five_day": "-1.10%",
+      "price": "1,639.35",
+      "one_day": "6.69%",
+      "five_day": "3.24%",
       "trend": "range_bound",
-      "direction": "down"
+      "direction": "up"
     },
     {
       "symbol": "BTC",
       "group": "CRYPTO",
-      "price": "48,248.83",
-      "one_day": "-1.51%",
-      "five_day": "-1.94%",
+      "price": "50,723.72",
+      "one_day": "5.59%",
+      "five_day": "1.73%",
       "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "BZ=F",
+      "group": "COMMODITIES",
+      "price": "85.87",
+      "one_day": "-3.92%",
+      "five_day": "-8.55%",
+      "trend": "strong_downtrend",
       "direction": "down"
     },
     {
-      "symbol": "GC=F",
+      "symbol": "BINANCECOIN",
+      "group": "CRYPTO",
+      "price": "469.49",
+      "one_day": "2.83%",
+      "five_day": "0.44%",
+      "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "SOLANA",
+      "group": "CRYPTO",
+      "price": "60.92",
+      "one_day": "2.72%",
+      "five_day": "-0.69%",
+      "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "HG=F",
       "group": "COMMODITIES",
-      "price": "3,560.10",
-      "one_day": "-1.19%",
-      "five_day": "-2.08%",
-      "trend": "downtrend",
-      "direction": "down"
+      "price": "5.49",
+      "one_day": "2.05%",
+      "five_day": "1.85%",
+      "trend": "range_bound",
+      "direction": "up"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2026-12-30/COMMODITIES_summary.png"
+      "src": "charts/2026-12-31/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2026-12-30/CRYPTO_summary.png"
+      "src": "charts/2026-12-31/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2026-12-30/HK_MARKET_summary.png"
+      "src": "charts/2026-12-31/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2026-12-30/US_EQUITY_summary.png"
+      "src": "charts/2026-12-31/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2026-12-30.html"
+  "latest_report_href": "reports/2026-12-31.html"
 }
