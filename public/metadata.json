@@ -1,16 +1,19 @@
 {
-  "latest_date": "2027-01-01",
-  "market_data_date": "2027-01-01",
-  "chart_date": "2027-01-01",
+  "latest_date": "2027-01-02",
+  "market_data_date": "2027-01-02",
+  "chart_date": "2027-01-02",
   "regime": "mixed",
   "regime_summary": "股指回落、VIX 抬升且避险资产走强，市场偏风险规避。 但存在信号冲突，需要降低单一叙事置信度。",
   "key_moves": [
-    "SPY 下跌 -0.90%",
-    "QQQ 下跌 -0.75%",
+    "SPY 下跌 -0.85%",
+    "QQQ 下跌 -1.06%",
     "VIX 上涨 5.17%",
-    "DXY 上涨 0.42%",
-    "Gold 上涨 1.56%",
-    "Oil 上涨 5.61%"
+    "TLT 下跌 -1.74%",
+    "DXY 上涨 0.41%",
+    "Gold 上涨 1.79%",
+    "Oil 上涨 5.91%",
+    "BTC 下跌 -4.16%",
+    "ETH 下跌 -3.07%"
   ],
   "watch_points": [
     "关注避险是否演变为信用或流动性压力。"
@@ -18,11 +21,11 @@
   "cards": [
     {
       "label": "美股 SPY",
-      "value": "-0.90%"
+      "value": "-0.85%"
     },
     {
       "label": "QQQ",
-      "value": "-0.75%"
+      "value": "-1.06%"
     },
     {
       "label": "VIX",
@@ -30,74 +33,53 @@
     },
     {
       "label": "BTC",
-      "value": "-1.43%"
+      "value": "-4.16%"
     },
     {
       "label": "Gold",
-      "value": "1.56%"
+      "value": "1.79%"
     },
     {
       "label": "Oil",
-      "value": "5.61%"
+      "value": "5.91%"
     }
   ],
   "top_themes": [
-    "central_bank_decision: FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-    "earnings: Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-    "crypto_market_structure: New York says new stablecoin regime meets GENIUS Act standards"
+    "commodity_supply: Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran"
   ],
   "news_counts": {
-    "must_read": 5,
-    "policy_watch": 2,
-    "background": 8
+    "must_read": 3,
+    "policy_watch": 0,
+    "background": 5
   },
   "focus_news": [
     {
-      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
-      "event_type": "central_bank_decision",
-      "importance_tier": 1,
+      "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "event_type": "commodity_supply",
+      "importance_tier": 2,
+      "impact_strength": "high",
+      "impact_direction": "mixed",
+      "reason": "大宗商品供给变化会影响能源价格、通胀预期和资源股。",
+      "market_impact": "主要影响 CL=F，方向为 positive，强度 high；供给扰动或 OPEC 减产通常推升 WTI 原油。",
+      "assets": [
+        "BZ=F",
+        "CL=F",
+        "SPY"
+      ]
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch Top Stories",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "event_type": "other",
+      "importance_tier": 3,
       "impact_strength": "low",
       "impact_direction": "unknown",
-      "reason": "央行决策会重定价利率、汇率、久期资产和风险资产。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
+      "reason": "这条信息暂未匹配到重大宏观、政策或市场事件，更适合作为背景跟踪。",
+      "market_impact": "更偏背景信息，短期市场影响可能有限。",
       "assets": []
-    },
-    {
-      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "source": "MarketWatch Top Stories",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "event_type": "earnings",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "大型科技股盈利和资本开支会影响纳指、半导体和 AI 交易主线。",
-      "market_impact": "主要影响 QQQ，方向为 mixed，强度 high；AI 资本开支会影响大型科技股盈利和估值预期。",
-      "assets": [
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "NVDA"
-      ]
-    },
-    {
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-      "event_type": "crypto_market_structure",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
     },
     {
       "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
@@ -112,63 +94,33 @@
       "assets": []
     }
   ],
-  "policy_news": [
-    {
-      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
-      "event_type": "central_bank_decision",
-      "importance_tier": 1,
-      "impact_strength": "low",
-      "impact_direction": "unknown",
-      "reason": "央行决策会重定价利率、汇率、久期资产和风险资产。",
-      "market_impact": "可能影响利率、汇率、风险资产或大宗商品预期，但当前公开信息不足以判断明确方向。",
-      "assets": []
-    },
-    {
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-      "event_type": "crypto_market_structure",
-      "importance_tier": 2,
-      "impact_strength": "high",
-      "impact_direction": "mixed",
-      "reason": "加密市场结构和监管变化会影响 BTC、ETH 及相关股票的风险溢价。",
-      "market_impact": "主要影响 BTC，方向为 mixed，强度 high；加密监管或 ETF 进展会改变 BTC 的资金流和风险溢价。",
-      "assets": [
-        "BTC",
-        "COIN",
-        "ETH",
-        "crypto market"
-      ]
-    }
-  ],
+  "policy_news": [],
   "asset_movers": [
     {
       "symbol": "HG=F",
       "group": "COMMODITIES",
-      "price": "6.03",
-      "one_day": "10.92%",
-      "five_day": "11.37%",
+      "price": "5.98",
+      "one_day": "10.11%",
+      "five_day": "10.54%",
+      "trend": "range_bound",
+      "direction": "up"
+    },
+    {
+      "symbol": "CL=F",
+      "group": "COMMODITIES",
+      "price": "80.87",
+      "one_day": "5.91%",
+      "five_day": "-0.52%",
       "trend": "range_bound",
       "direction": "up"
     },
     {
       "symbol": "SI=F",
       "group": "COMMODITIES",
-      "price": "42.54",
-      "one_day": "5.63%",
-      "five_day": "2.60%",
+      "price": "42.44",
+      "one_day": "5.38%",
+      "five_day": "2.37%",
       "trend": "downtrend",
-      "direction": "up"
-    },
-    {
-      "symbol": "CL=F",
-      "group": "COMMODITIES",
-      "price": "80.64",
-      "one_day": "5.61%",
-      "five_day": "-0.80%",
-      "trend": "range_bound",
       "direction": "up"
     },
     {
@@ -181,59 +133,59 @@
       "direction": "up"
     },
     {
+      "symbol": "BTC",
+      "group": "CRYPTO",
+      "price": "47,276.28",
+      "one_day": "-4.16%",
+      "five_day": "-3.98%",
+      "trend": "downtrend",
+      "direction": "down"
+    },
+    {
       "symbol": "BZ=F",
       "group": "COMMODITIES",
-      "price": "90.26",
-      "one_day": "3.71%",
-      "five_day": "-0.43%",
+      "price": "90.33",
+      "one_day": "3.79%",
+      "five_day": "-0.35%",
       "trend": "range_bound",
       "direction": "up"
     },
     {
-      "symbol": "RIPPLE",
+      "symbol": "ETH",
       "group": "CRYPTO",
-      "price": "0.74",
-      "one_day": "-2.19%",
-      "five_day": "-7.96%",
-      "trend": "downtrend",
-      "direction": "down"
-    },
-    {
-      "symbol": "NG=F",
-      "group": "COMMODITIES",
-      "price": "2.70",
-      "one_day": "-1.86%",
-      "five_day": "-23.88%",
+      "price": "1,548.68",
+      "one_day": "-3.07%",
+      "five_day": "-1.83%",
       "trend": "range_bound",
       "direction": "down"
     },
     {
-      "symbol": "GC=F",
-      "group": "COMMODITIES",
-      "price": "3,588.90",
-      "one_day": "1.56%",
-      "five_day": "-0.82%",
+      "symbol": "BINANCECOIN",
+      "group": "CRYPTO",
+      "price": "448.97",
+      "one_day": "-3.03%",
+      "five_day": "-3.21%",
       "trend": "downtrend",
-      "direction": "up"
+      "direction": "down"
     }
   ],
   "chart_tiles": [
     {
       "label": "COMMODITIES",
-      "src": "charts/2027-01-01/COMMODITIES_summary.png"
+      "src": "charts/2027-01-02/COMMODITIES_summary.png"
     },
     {
       "label": "CRYPTO",
-      "src": "charts/2027-01-01/CRYPTO_summary.png"
+      "src": "charts/2027-01-02/CRYPTO_summary.png"
     },
     {
       "label": "HK_MARKET",
-      "src": "charts/2027-01-01/HK_MARKET_summary.png"
+      "src": "charts/2027-01-02/HK_MARKET_summary.png"
     },
     {
       "label": "US_EQUITY",
-      "src": "charts/2027-01-01/US_EQUITY_summary.png"
+      "src": "charts/2027-01-02/US_EQUITY_summary.png"
     }
   ],
-  "latest_report_href": "reports/2027-01-01.html"
+  "latest_report_href": "reports/2027-01-02.html"
 }
